@@ -1,11 +1,8 @@
-<!DOCTYPE html>
-<html lang="fr">
+<!DOCTYPE html><html lang="fr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DigitalBoost | Apprendre, Progresser, Réussir</title>
-
-<style>
+<title>DigitalBoost | Apprendre, Progresser, Réussir</title><style>
 * {
     margin: 0;
     padding: 0;
@@ -19,13 +16,15 @@ body {
 }
 
 header {
-    padding: 30px 8%;
+    padding: 20px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     border-bottom: 1px solid #19365c;
     min-height: 90px;
+    position: relative;
 }
+
 .logo {
     font-size: 30px;
     font-weight: bold;
@@ -35,6 +34,7 @@ header {
 .logo span {
     color: #ffd43b;
 }
+
 nav {
     display: flex;
     align-items: center;
@@ -61,49 +61,9 @@ nav a:hover {
     cursor: pointer;
 }
 
-@media (max-width: 768px) {
-    header {
-        padding: 15px 5%;
-    }
-
-    .logo img {
-        width: 75px !important;
-    }
-
-    .logo {
-        font-size: 20px;
-    }
-
-    .menu-btn {
-        display: block;
-    }
-
-    nav {
-        display: none;
-    nav {
-    display: none;
-    position: absolute;
-    top: 90px;
-    right: 0;
-    width: 200px;
-    background: #0d2040;
-    flex-direction: column;
-    align-items: flex-end;
-    padding: 20px;
-    z-index: 100;
-    }
-
-    nav.active {
-        display: flex;
-    }
-
-    nav a {
-        margin: 12px 0;
-    }
-
-    header {
-        position: relative;
-    }
+.hero {
+    text-align: center;
+    padding: 100px 20px;
 }
 
 .hero h1 {
@@ -173,16 +133,62 @@ footer {
     padding: 30px 15px;
     color: #aabbd1;
 }
-</style>
-</head>
 
-<body>
+/* MENU POUR TELEPHONE */
 
-<header>
-    <div class="logo">
-        <img src="logo-digitalboost.png" alt="Logo DigitalBoost" style="width:120px; vertical-align:middle;">
-        Digital<span>Boost</span>
-    </div>
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .logo img {
+        width: 75px !important;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 220px;
+        background: #0d2040;
+        flex-direction: column;
+        align-items: flex-end;
+        padding: 20px;
+        z-index: 100;
+        border-radius: 0 0 0 10px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        margin: 12px 0;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero {
+        padding: 70px 20px;
+    }
+}
+
+</style></head><body><header><div class="logo">
+    <img src="logo-digitalboost.png" alt="Logo DigitalBoost" style="width:120px; vertical-align:middle;">
+    Digital<span>Boost</span>
+</div>
 
 <button class="menu-btn" onclick="toggleMenu()">☰</button>
 
@@ -192,63 +198,58 @@ footer {
     <a href="#ebooks">Ebooks</a>
     <a href="#apropos">À propos</a>
     <a href="#contact">Contact</a>
-    </nav>
-</header>
+</nav>
 
-<section class="hero">
-    <h1>Bienvenue chez <span>DigitalBoost</span></h1>
+</header><section class="hero"><h1>Bienvenue chez <span>DigitalBoost</span></h1>
 
-    <p>
-        Apprenez de nouvelles compétences, développez votre potentiel
-        et construisez votre avenir grâce au numérique.
-    </p>
+<p>
+    Apprenez de nouvelles compétences, développez votre potentiel
+    et construisez votre avenir grâce au numérique.
+</p>
 
-    <a href="#formations" class="button">
-        Découvrir nos formations
-    </a>
-</section>
+<a href="#formations" class="button">
+    Découvrir nos formations
+</a>
 
-<section class="section" id="formations">
-    <h2>Nos domaines de formation</h2>
+</section><section class="section" id="formations"><h2>Nos domaines de formation</h2>
 
-    <div class="cards">
+<div class="cards">
 
-        <div class="card">
-            <h3>Intelligence artificielle</h3>
-            <p>Découvrez les outils de l'IA et apprenez à les utiliser efficacement.</p>
-        </div>
-
-        <div class="card">
-            <h3>Business en ligne</h3>
-            <p>Découvrez les opportunités du commerce et de l'entrepreneuriat numérique.</p>
-        </div>
-
-        <div class="card">
-            <h3>Emploi et carrière</h3>
-            <p>Développez vos compétences et améliorez vos opportunités professionnelles.</p>
-        </div>
-
-        <div class="card">
-            <h3>Développement personnel</h3>
-            <p>Renforcez votre discipline, votre confiance et votre potentiel.</p>
-        </div>
-
+    <div class="card">
+        <h3>Intelligence artificielle</h3>
+        <p>Découvrez les outils de l'IA et apprenez à les utiliser efficacement.</p>
     </div>
-</section>
-<section class="section" id="contact">
-    <h2>Contactez-nous</h2>
-    <p>Une question ? Envie d'apprendre et de progresser avec DigitalBoost ?</p>
-    <a href="mailto:contact@mydigitalboost.com" class="button">
-        Nous contacter
-    </a>
-</section>
-<footer>
+
+    <div class="card">
+        <h3>Business en ligne</h3>
+        <p>Découvrez les opportunités du commerce et de l'entrepreneuriat numérique.</p>
+    </div>
+
+    <div class="card">
+        <h3>Emploi et carrière</h3>
+        <p>Développez vos compétences et améliorez vos opportunités professionnelles.</p>
+    </div>
+
+    <div class="card">
+        <h3>Développement personnel</h3>
+        <p>Renforcez votre discipline, votre confiance et votre potentiel.</p>
+    </div>
+
+</div>
+
+</section><section class="section" id="contact"><h2>Contactez-nous</h2>
+
+<p>Une question ? Envie d'apprendre et de progresser avec DigitalBoost ?</p>
+
+<a href="mailto:contact@mydigitalboost.com" class="button">
+    Nous contacter
+</a>
+
+</section><footer>
     <p>DigitalBoost © 2026 - Apprendre • Progresser • Réussir</p>
-</footer>
-<script>
+</footer><script>
 function toggleMenu() {
     document.getElementById("menu").classList.toggle("active");
 }
-</script>
-</body>
+</script></body>
 </html>
