@@ -332,14 +332,21 @@ nav a:hover {
     text-decoration: none;
     border: none;
     border-radius: 9px;
-    cursor: pointer;
+    cursor: not-allowed;
     transition: all 0.3s ease;
     box-shadow: 0 4px 12px rgba(255, 212, 59, 0.20);
+    appearance: none;
+    opacity: 1;
+}
+
+.buy-button:disabled {
+    background: #ffd43b;
+    color: #07152e;
+    opacity: 1;
 }
 
 .buy-button:hover {
     background: #ffe477;
-    transform: translateY(-3px);
     box-shadow: 0 7px 18px rgba(255, 212, 59, 0.35);
 }
 
@@ -614,7 +621,7 @@ Développez votre discipline, votre constance et votre capacité
 
 <div class="ebook-price">
     <span data-i18n="priceLabel">Prix de lancement</span>
-    <strong>2 500 FCFA</strong>
+    <strong data-i18n="bookPrice">2 500 FCFA</strong>
 </div>
 
 <!-- Bouton visuel, à connecter au paiement ultérieurement -->
@@ -832,6 +839,7 @@ book4Title: "ChatGPT for Everyone",
 book4Text: "Learn how to use ChatGPT to improve your learning, work and digital projects.",
 
 priceLabel: "Launch price",
+bookPrice: "€7.99",
 buyNow: "BUY NOW",
 
 comingSoon: "COMING SOON",
@@ -897,6 +905,7 @@ book4Title: "ChatGPT for Everyone",
 book4Text: "Learn how to use ChatGPT to improve your learning, work and digital projects.",
 
 priceLabel: "Prix de lancement",
+bookPrice: "2 500 FCFA",
 buyNow: "ACHETER MAINTENANT",
 
 comingSoon: "BIENTÔT DISPONIBLE",
