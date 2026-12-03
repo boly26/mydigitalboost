@@ -557,6 +557,7 @@ footer p {
 </head>
 
 <body>
+
 <header>
     <a href="#accueil" class="logo" onclick="goHome(event)">
         <img src="logo-digitalboost.png" alt="Logo DigitalBoost">
@@ -581,8 +582,8 @@ footer p {
 <section class="hero" id="accueil">
     <div class="hero-tag" data-i18n="hero_tag">APPRENDRE • PROGRESSER • RÉUSSIR</div>
 
-    <h1 data-i18n="hero_title">
-        Construisez votre avenir avec <span>DigitalBoost</span>
+    <h1>
+        <span data-i18n="hero_title">Construisez votre avenir avec DigitalBoost</span>
     </h1>
 
     <p data-i18n="hero_text">
@@ -650,7 +651,7 @@ footer p {
 
                 <div class="ebook-price">
                     <span data-i18n="price_label">Prix de lancement</span>
-                    <strong>2 500 FCFA</strong>
+                    <strong id="productPrice">2 500 FCFA</strong>
                 </div>
 
                 <a href="discipline-reussite.html?lang=fr" class="details-button product-link" data-i18n="details_button">Découvrir le ebook</a>
@@ -805,6 +806,7 @@ footer p {
 </footer>
 
 <script>
+
 /* NAVIGATION ACCUEIL */
 
 function goHome(event) {
@@ -843,123 +845,192 @@ function toggleFaq(button) {
     button.parentElement.classList.toggle("active");
 }
 
-/* LANGUES */
-
-let currentLanguage = "fr";
+/* TRADUCTIONS */
 
 const translations = {
+
 fr: {
-nav_home:"Accueil", nav_training:"Formations", nav_ebooks:"Ebooks",
-nav_faq:"FAQ", nav_about:"À propos", nav_contact:"Contact",
+nav_home:"Accueil",
+nav_training:"Formations",
+nav_ebooks:"Ebooks",
+nav_faq:"FAQ",
+nav_about:"À propos",
+nav_contact:"Contact",
+
 hero_tag:"APPRENDRE • PROGRESSER • RÉUSSIR",
 hero_title:"Construisez votre avenir avec DigitalBoost",
 hero_text:"Découvrez des ressources pratiques, des ebooks et des formations conçus pour développer vos compétences, améliorer votre quotidien et donner vie à vos ambitions.",
 hero_button:"Découvrir nos ebooks",
+
 training_title:"Nos domaines de formation",
 training_description:"Des ressources accessibles et pratiques pour vous accompagner dans votre évolution personnelle et professionnelle.",
+
 training_ai:"Intelligence artificielle",
 training_ai_text:"Apprenez à utiliser les outils d'intelligence artificielle pour gagner du temps et développer vos possibilités.",
+
 training_business:"Business en ligne",
 training_business_text:"Découvrez les bases du numérique, des produits digitaux et des opportunités du commerce en ligne.",
+
 training_career:"Emploi et carrière",
 training_career_text:"Développez vos compétences professionnelles et apprenez à mieux préparer votre avenir.",
+
 training_personal:"Développement personnel",
 training_personal_text:"Renforcez votre discipline, votre confiance en vous et votre capacité à atteindre vos objectifs.",
+
 ebooks_title:"Nos ebooks",
 ebooks_description:"Des guides pratiques pour apprendre, passer à l'action et progresser à votre rythme.",
+
 book1_cover:"DISCIPLINE & RÉUSSITE",
 book1_title:"Discipline & Réussite",
 book1_text:"Un guide pratique pour construire une discipline durable, développer de bonnes habitudes et avancer vers vos objectifs.",
+
 price_label:"Prix de lancement",
 details_button:"Découvrir le ebook",
 buy_button:"Achat bientôt disponible",
+
 book2_text:"La version anglaise de notre guide pour développer une discipline solide et construire une réussite durable.",
 book3_text:"Apprenez à comprendre et à utiliser ChatGPT dans votre vie quotidienne et professionnelle.",
 book4_text:"Learn how to understand and use ChatGPT in your everyday and professional life.",
+
 coming_soon:"BIENTÔT DISPONIBLE",
+
 faq_title:"Questions fréquentes",
 faq_description:"Retrouvez ici les réponses aux questions les plus courantes concernant DigitalBoost.",
+
 faq_q1:"Qu'est-ce que DigitalBoost ?",
 faq_a1:"DigitalBoost est une plateforme de ressources numériques proposant des ebooks et des formations pratiques pour accompagner votre progression personnelle et professionnelle.",
+
 faq_q2:"À qui s'adressent nos ressources ?",
 faq_a2:"Nos ressources s'adressent aux personnes qui souhaitent apprendre, développer leurs compétences et améliorer leur quotidien, quel que soit leur niveau de départ.",
+
 faq_q3:"Faut-il avoir de l'expérience ?",
 faq_a3:"Non. Nos contenus sont conçus pour être accessibles et accompagner aussi bien les débutants que les personnes ayant déjà de l'expérience.",
+
 faq_q4:"Comment acheter un ebook ?",
 faq_a4:"Les modalités d'achat seront bientôt disponibles. Nous préparons une solution de paiement simple et adaptée à nos clients.",
+
 faq_q5:"Les ebooks sont-ils numériques ?",
 faq_a5:"Oui. Nos ebooks sont des documents numériques conçus pour être consultés sur téléphone, tablette ou ordinateur.",
+
 faq_q6:"Les contenus sont-ils disponibles en anglais ?",
 faq_a6:"Certains contenus seront proposés en français et en anglais afin de toucher un public international.",
+
 faq_q7:"Puis-je consulter les ressources à mon rythme ?",
 faq_a7:"Oui. Nos ressources numériques sont conçues pour vous permettre d'apprendre à votre rythme et de revenir sur les notions importantes.",
+
 faq_q8:"Comment contacter DigitalBoost ?",
 faq_a8:"Vous pouvez nous écrire à l'adresse contact@mydigitalboost.com.",
+
 about_title:"À propos de DigitalBoost",
 about_text:"DigitalBoost est né d'une ambition simple : rendre l'apprentissage numérique et le développement personnel plus accessibles. Nous souhaitons proposer des ressources utiles, concrètes et de qualité pour aider chacun à apprendre, progresser et réussir.",
+
 contact_title:"Contactez-nous",
 contact_text:"Une question, une suggestion ou besoin d'informations ? Nous serons heureux de vous lire.",
 contact_email:"Adresse e-mail :",
+
 footer_rights:"Tous droits réservés.",
 footer_slogan:"Apprendre • Progresser • Réussir"
 },
 
 en: {
-nav_home:"Home", nav_training:"Training", nav_ebooks:"Ebooks",
-nav_faq:"FAQ", nav_about:"About", nav_contact:"Contact",
+nav_home:"Home",
+nav_training:"Training",
+nav_ebooks:"Ebooks",
+nav_faq:"FAQ",
+nav_about:"About",
+nav_contact:"Contact",
+
 hero_tag:"LEARN • GROW • SUCCEED",
 hero_title:"Build your future with DigitalBoost",
 hero_text:"Discover practical resources, ebooks and training programs designed to develop your skills, improve your daily life and bring your ambitions to life.",
 hero_button:"Explore our ebooks",
+
 training_title:"Our learning areas",
 training_description:"Accessible and practical resources to support your personal and professional growth.",
+
 training_ai:"Artificial Intelligence",
 training_ai_text:"Learn how to use artificial intelligence tools to save time and expand your possibilities.",
+
 training_business:"Online Business",
 training_business_text:"Explore the fundamentals of digital business, digital products and online opportunities.",
+
 training_career:"Jobs and Career",
 training_career_text:"Develop your professional skills and learn how to better prepare for your future.",
+
 training_personal:"Personal Development",
 training_personal_text:"Strengthen your discipline, self-confidence and ability to achieve your goals.",
+
 ebooks_title:"Our ebooks",
 ebooks_description:"Practical guides to help you learn, take action and grow at your own pace.",
+
 book1_cover:"DISCIPLINE & SUCCESS",
 book1_title:"Discipline & Success",
 book1_text:"A practical guide to building lasting discipline, developing positive habits and moving towards your goals.",
+
 price_label:"Launch price",
 details_button:"Discover this ebook",
 buy_button:"Purchases coming soon",
+
 book2_text:"Our English-language guide to building strong discipline and creating lasting success.",
 book3_text:"Learn how to understand and use ChatGPT in your everyday and professional life.",
 book4_text:"Learn how to understand and use ChatGPT in your everyday and professional life.",
+
 coming_soon:"COMING SOON",
+
 faq_title:"Frequently Asked Questions",
 faq_description:"Find answers to the most common questions about DigitalBoost.",
+
 faq_q1:"What is DigitalBoost?",
 faq_a1:"DigitalBoost is a digital learning platform offering ebooks and practical training to support your personal and professional growth.",
+
 faq_q2:"Who are our resources for?",
 faq_a2:"Our resources are designed for people who want to learn, develop their skills and improve their daily lives, whatever their starting level.",
+
 faq_q3:"Do I need prior experience?",
 faq_a3:"No. Our content is designed to be accessible to both beginners and people who already have some experience.",
+
 faq_q4:"How can I purchase an ebook?",
 faq_a4:"Purchase options will be available soon. We are preparing a simple payment solution adapted to our customers.",
+
 faq_q5:"Are the ebooks digital?",
 faq_a5:"Yes. Our ebooks are digital documents designed to be read on a phone, tablet or computer.",
+
 faq_q6:"Is content available in English?",
 faq_a6:"Some of our content will be available in both French and English to reach an international audience.",
+
 faq_q7:"Can I study at my own pace?",
 faq_a7:"Yes. Our digital resources allow you to learn at your own pace and revisit important concepts whenever you need.",
+
 faq_q8:"How can I contact DigitalBoost?",
 faq_a8:"You can write to us at contact@mydigitalboost.com.",
+
 about_title:"About DigitalBoost",
 about_text:"DigitalBoost was created with a simple ambition: to make digital learning and personal development more accessible. We aim to provide useful, practical and high-quality resources to help everyone learn, grow and succeed.",
+
 contact_title:"Contact us",
 contact_text:"Have a question, a suggestion or need more information? We would be happy to hear from you.",
 contact_email:"Email address:",
+
 footer_rights:"All rights reserved.",
 footer_slogan:"Learn • Grow • Succeed"
 }
+
 };
+
+/* LANGUE ACTUELLE */
+
+let currentLanguage = "fr";
+
+/* PRIX SELON LA LANGUE */
+
+function updateProductPrice() {
+    const price = document.getElementById("productPrice");
+
+    if (price) {
+        price.textContent =
+            currentLanguage === "fr" ? "2 500 FCFA" : "7.99 €";
+    }
+}
 
 /* LIENS DES EBOOKS */
 
@@ -971,38 +1042,70 @@ function updateProductLinks() {
     });
 }
 
-/* CHANGEMENT DE LANGUE */
+/* APPLICATION DE LA LANGUE */
 
-function changeLanguage() {
-    currentLanguage = currentLanguage === "fr" ? "en" : "fr";
+function applyLanguage() {
 
     document.documentElement.lang = currentLanguage;
 
     document.querySelectorAll("[data-i18n]").forEach(function(element) {
+
         const key = element.getAttribute("data-i18n");
 
         if (translations[currentLanguage][key]) {
             element.textContent = translations[currentLanguage][key];
         }
+
     });
 
     document.getElementById("languageBtn").textContent =
         currentLanguage === "fr" ? "🇬🇧 EN" : "🇫🇷 FR";
+
+    updateProductLinks();
+    updateProductPrice();
+}
+
+/* CHANGEMENT DE LANGUE */
+
+function changeLanguage() {
+
+    currentLanguage = currentLanguage === "fr" ? "en" : "fr";
+
+    localStorage.setItem("digitalboostLanguage", currentLanguage);
+
+    applyLanguage();
 
     document.getElementById("menu").classList.remove("active");
 
     document.querySelectorAll(".faq-item").forEach(function(item) {
         item.classList.remove("active");
     });
-
-    updateProductLinks();
 }
 
 /* INITIALISATION */
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
-updateProductLinks();
+/* RÉCUPÉRATION DE LA LANGUE */
+
+const urlLanguage = new URLSearchParams(window.location.search).get("lang");
+
+const savedLanguage = localStorage.getItem("digitalboostLanguage");
+
+if (urlLanguage === "fr" || urlLanguage === "en") {
+    currentLanguage = urlLanguage;
+} else if (savedLanguage === "fr" || savedLanguage === "en") {
+    currentLanguage = savedLanguage;
+} else {
+    currentLanguage = "fr";
+}
+
+localStorage.setItem("digitalboostLanguage", currentLanguage);
+
+/* AFFICHAGE INITIAL */
+
+applyLanguage();
+
 </script>
 
 </body>
