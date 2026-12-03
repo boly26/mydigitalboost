@@ -3,25 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>DigitalBoost | Apprendre, Progresser, Réussir</title>
 <meta name="description" content="DigitalBoost : ebooks et formations pratiques pour développer vos compétences, réussir et entreprendre dans le numérique.">
+<title>DigitalBoost | Apprendre, Progresser, Réussir</title>
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html { scroll-behavior: smooth; }
-
-body {
-    font-family: Arial, sans-serif;
-    background: #07152e;
-    color: white;
-}
-
 :root {
     --blue: #25baff;
     --yellow: #ffd43b;
@@ -31,17 +16,32 @@ body {
     --text: #c5d2e5;
 }
 
-/* HEADER */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--dark);
+    color: white;
+}
 
 header {
-    padding: 15px 7%;
+    padding: 14px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     border-bottom: 1px solid #19365c;
     position: sticky;
     top: 0;
-    background: #07152e;
+    background: var(--dark);
     z-index: 1000;
 }
 
@@ -54,19 +54,25 @@ header {
     color: var(--blue);
 }
 
-.logo img { width: 65px; }
-.logo span { color: var(--yellow); }
+.logo img {
+    width: 65px;
+    height: auto;
+}
+
+.logo span {
+    color: var(--yellow);
+}
 
 .header-right {
     display: flex;
     align-items: center;
-    gap: 25px;
+    gap: 22px;
 }
 
 nav {
     display: flex;
     align-items: center;
-    gap: 23px;
+    gap: 22px;
 }
 
 nav a {
@@ -76,7 +82,9 @@ nav a {
     font-weight: bold;
 }
 
-nav a:hover { color: var(--blue); }
+nav a:hover {
+    color: var(--blue);
+}
 
 .language {
     background: var(--card);
@@ -97,12 +105,12 @@ nav a:hover { color: var(--blue); }
     cursor: pointer;
 }
 
-/* HERO */
+/* ACCUEIL */
 
 .hero {
     padding: 105px 8%;
     text-align: center;
-    background: radial-gradient(circle at top, #123b69, #07152e 65%);
+    background: radial-gradient(circle at top, #123b69, var(--dark) 65%);
 }
 
 .hero-tag {
@@ -121,7 +129,9 @@ nav a:hover { color: var(--blue); }
     margin-bottom: 22px;
 }
 
-.hero h1 span { color: var(--blue); }
+.hero h1 span {
+    color: var(--blue);
+}
 
 .hero p {
     color: var(--text);
@@ -155,7 +165,9 @@ nav a:hover { color: var(--blue); }
     text-align: center;
 }
 
-.section-dark { background: var(--section); }
+.section-dark {
+    background: var(--section);
+}
 
 .section-title {
     font-size: 32px;
@@ -209,7 +221,9 @@ nav a:hover { color: var(--blue); }
 
 /* EBOOKS */
 
-.ebooks { background: #07152e; }
+.ebooks {
+    background: var(--dark);
+}
 
 .ebook-card {
     background: var(--card);
@@ -233,7 +247,7 @@ nav a:hover { color: var(--blue); }
     align-items: center;
     padding: 25px;
     text-align: center;
-    background: linear-gradient(145deg, #123d70, #07152e);
+    background: linear-gradient(145deg, #123d70, var(--dark));
 }
 
 .book-cover h3 {
@@ -249,11 +263,21 @@ nav a:hover { color: var(--blue); }
     letter-spacing: 2px;
 }
 
-.cover-2 { background: linear-gradient(145deg, #145b8c, #07152e); }
-.cover-3 { background: linear-gradient(145deg, #6a4aa1, #07152e); }
-.cover-4 { background: linear-gradient(145deg, #175c61, #07152e); }
+.cover-2 {
+    background: linear-gradient(145deg, #145b8c, var(--dark));
+}
 
-.ebook-info { padding: 23px; }
+.cover-3 {
+    background: linear-gradient(145deg, #6a4aa1, var(--dark));
+}
+
+.cover-4 {
+    background: linear-gradient(145deg, #175c61, var(--dark));
+}
+
+.ebook-info {
+    padding: 23px;
+}
 
 .ebook-info h3 {
     color: var(--yellow);
@@ -265,8 +289,13 @@ nav a:hover { color: var(--blue); }
     display: inline-block;
 }
 
-.ebook-title-link h3 { transition: 0.3s; }
-.ebook-title-link:hover h3 { color: var(--blue); }
+.ebook-title-link h3 {
+    transition: 0.3s;
+}
+
+.ebook-title-link:hover h3 {
+    color: var(--blue);
+}
 
 .ebook-info p {
     color: var(--text);
@@ -277,7 +306,7 @@ nav a:hover { color: var(--blue); }
 .ebook-price {
     margin-top: 22px;
     padding: 15px;
-    background: #0d2040;
+    background: var(--section);
     border: 1px solid #31527b;
     border-radius: 10px;
     display: flex;
@@ -320,12 +349,11 @@ nav a:hover { color: var(--blue); }
     width: 100%;
     margin-top: 18px;
     padding: 15px 12px;
-    background: #ffd43b;
-    color: #07152e;
+    background: var(--yellow);
+    color: var(--dark);
     text-align: center;
     font-size: 14px;
     font-weight: bold;
-    text-decoration: none;
     border: none;
     border-radius: 9px;
     cursor: not-allowed;
@@ -344,7 +372,9 @@ nav a:hover { color: var(--blue); }
 
 /* FAQ */
 
-.faq-section { background: var(--section); }
+.faq-section {
+    background: var(--section);
+}
 
 .faq-container {
     max-width: 850px;
@@ -358,10 +388,7 @@ nav a:hover { color: var(--blue); }
     border-radius: 10px;
     margin-bottom: 14px;
     overflow: hidden;
-    transition: 0.3s;
 }
-
-.faq-item:hover { border-color: var(--blue); }
 
 .faq-question {
     width: 100%;
@@ -379,8 +406,684 @@ nav a:hover { color: var(--blue); }
     gap: 15px;
 }
 
-.faq-question:hover { color: var(--blue); }
+.faq-question:hover {
+    color: var(--blue);
+}
 
 .faq-icon {
     color: var(--yellow);
-    font-size
+    font-size: 22px;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 20px 20px;
+    color: var(--text);
+    line-height: 1.7;
+}
+
+.faq-item.active .faq-answer {
+    display: block;
+}
+
+.faq-item.active .faq-icon {
+    transform: rotate(45deg);
+}
+
+/* A PROPOS ET CONTACT */
+
+.info-box {
+    max-width: 800px;
+    margin: 35px auto 0;
+    padding: 30px;
+    background: var(--card);
+    border: 1px solid #203e66;
+    border-radius: 14px;
+}
+
+.info-box p {
+    color: var(--text);
+    line-height: 1.9;
+}
+
+.contact-link {
+    color: var(--yellow);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-link:hover {
+    color: var(--blue);
+}
+
+/* FOOTER */
+
+footer {
+    background: #050f21;
+    padding: 30px 8%;
+    text-align: center;
+    border-top: 1px solid #19365c;
+}
+
+footer p {
+    color: var(--text);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+    header {
+        padding: 12px 5%;
+    }
+
+    .header-right {
+        gap: 12px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .logo img {
+        width: 48px;
+    }
+
+    .header-right {
+        gap: 10px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--dark);
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        border-top: 1px solid #19365c;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        font-size: 15px;
+        padding: 8px 0;
+    }
+
+    .hero {
+        padding: 75px 6%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="#accueil" class="logo">
+        <img src="logo-digitalboost.png" alt="Logo DigitalBoost">
+        <div>Digital<span>Boost</span></div>
+    </a>
+
+    <div class="header-right">
+        <nav id="menu">
+            <a href="#accueil" data-i18n="nav_home">Accueil</a>
+            <a href="#formations" data-i18n="nav_training">Formations</a>
+            <a href="#ebooks" data-i18n="nav_ebooks">Ebooks</a>
+            <a href="#faq" data-i18n="nav_faq">FAQ</a>
+            <a href="#apropos" data-i18n="nav_about">À propos</a>
+            <a href="#contact" data-i18n="nav_contact">Contact</a>
+        </nav>
+
+        <button class="language" id="languageBtn" onclick="changeLanguage()">🇬🇧 EN</button>
+        <button class="menu-btn" onclick="toggleMenu()" aria-label="Ouvrir le menu">☰</button>
+    </div>
+</header>
+
+<!-- ACCUEIL -->
+
+<section class="hero" id="accueil">
+    <div class="hero-tag" data-i18n="hero_tag">APPRENDRE • PROGRESSER • RÉUSSIR</div>
+
+    <h1 data-i18n="hero_title">
+        Construisez votre avenir avec <span>DigitalBoost</span>
+    </h1>
+
+    <p data-i18n="hero_text">
+        Découvrez des ressources pratiques, des ebooks et des formations conçus pour développer vos compétences, améliorer votre quotidien et donner vie à vos ambitions.
+    </p>
+
+    <a href="#ebooks" class="button" data-i18n="hero_button">Découvrir nos ebooks</a>
+</section>
+
+<!-- FORMATIONS -->
+
+<section class="section section-dark" id="formations">
+    <h2 class="section-title" data-i18n="training_title">Nos domaines de formation</h2>
+
+    <p class="section-description" data-i18n="training_description">
+        Des ressources accessibles et pratiques pour vous accompagner dans votre évolution personnelle et professionnelle.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <div class="card-icon">🤖</div>
+            <h3 data-i18n="training_ai">Intelligence artificielle</h3>
+            <p data-i18n="training_ai_text">
+                Apprenez à utiliser les outils d'intelligence artificielle pour gagner du temps et développer vos possibilités.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">💻</div>
+            <h3 data-i18n="training_business">Business en ligne</h3>
+            <p data-i18n="training_business_text">
+                Découvrez les bases du numérique, des produits digitaux et des opportunités du commerce en ligne.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🎯</div>
+            <h3 data-i18n="training_career">Emploi et carrière</h3>
+            <p data-i18n="training_career_text">
+                Développez vos compétences professionnelles et apprenez à mieux préparer votre avenir.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🚀</div>
+            <h3 data-i18n="training_personal">Développement personnel</h3>
+            <p data-i18n="training_personal_text">
+                Renforcez votre discipline, votre confiance en vous et votre capacité à atteindre vos objectifs.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- EBOOKS -->
+
+<section class="section ebooks" id="ebooks">
+    <h2 class="section-title" data-i18n="ebooks_title">Nos ebooks</h2>
+
+    <p class="section-description" data-i18n="ebooks_description">
+        Des guides pratiques pour apprendre, passer à l'action et progresser à votre rythme.
+    </p>
+
+    <div class="cards">
+
+        <!-- EBOOK 1 -->
+
+        <div class="ebook-card">
+            <div class="book-cover">
+                <h3 data-i18n="book1_cover">DISCIPLINE & RÉUSSITE</h3>
+                <p>DIGITALBOOST</p>
+            </div>
+
+            <div class="ebook-info">
+                <a href="discipline-reussite.html?lang=fr" class="ebook-title-link product-link">
+                    <h3 data-i18n="book1_title">Discipline & Réussite</h3>
+                </a>
+
+                <p data-i18n="book1_text">
+                    Un guide pratique pour construire une discipline durable, développer de bonnes habitudes et avancer vers vos objectifs.
+                </p>
+
+                <div class="ebook-price">
+                    <span data-i18n="price_label">Prix de lancement</span>
+                    <strong>2 500 FCFA</strong>
+                </div>
+
+                <a href="discipline-reussite.html?lang=fr" class="details-button product-link" data-i18n="details_button">
+                    Découvrir le ebook
+                </a>
+
+                <button class="buy-button" disabled data-i18n="buy_button">
+                    Achat bientôt disponible
+                </button>
+            </div>
+        </div>
+
+        <!-- EBOOK 2 -->
+
+        <div class="ebook-card">
+            <div class="book-cover cover-2">
+                <h3>DISCIPLINE & SUCCESS</h3>
+                <p>DIGITALBOOST</p>
+            </div>
+
+            <div class="ebook-info">
+                <h3>Discipline & Success</h3>
+                <p data-i18n="book2_text">
+                    La version anglaise de notre guide pour développer une discipline solide et construire une réussite durable.
+                </p>
+                <span class="status" data-i18n="coming_soon">BIENTÔT DISPONIBLE</span>
+            </div>
+        </div>
+
+        <!-- EBOOK 3 -->
+
+        <div class="ebook-card">
+            <div class="book-cover cover-3">
+                <h3>CHATGPT POUR TOUS</h3>
+                <p>DIGITALBOOST</p>
+            </div>
+
+            <div class="ebook-info">
+                <h3>ChatGPT pour tous</h3>
+                <p data-i18n="book3_text">
+                    Apprenez à comprendre et à utiliser ChatGPT dans votre vie quotidienne et professionnelle.
+                </p>
+                <span class="status" data-i18n="coming_soon">BIENTÔT DISPONIBLE</span>
+            </div>
+        </div>
+
+        <!-- EBOOK 4 -->
+
+        <div class="ebook-card">
+            <div class="book-cover cover-4">
+                <h3>CHATGPT FOR EVERYONE</h3>
+                <p>DIGITALBOOST</p>
+            </div>
+
+            <div class="ebook-info">
+                <h3>ChatGPT for Everyone</h3>
+                <p data-i18n="book4_text">
+                    Learn how to understand and use ChatGPT in your everyday and professional life.
+                </p>
+                <span class="status" data-i18n="coming_soon">COMING SOON</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FAQ -->
+
+<section class="section faq-section" id="faq">
+    <h2 class="section-title" data-i18n="faq_title">Questions fréquentes</h2>
+
+    <p class="section-description" data-i18n="faq_description">
+        Retrouvez ici les réponses aux questions les plus courantes concernant DigitalBoost.
+    </p>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+                <span data-i18n="faq_q1">Qu'est-ce que DigitalBoost ?</span>
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" data-i18n="faq_a1">
+                DigitalBoost est une plateforme de ressources numériques proposant des ebooks et des formations pratiques pour accompagner votre progression personnelle et professionnelle.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+                <span data-i18n="faq_q2">À qui s'adressent nos ressources ?</span>
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" data-i18n="faq_a2">
+                Nos ressources s'adressent aux personnes qui souhaitent apprendre, développer leurs compétences et améliorer leur quotidien, quel que soit leur niveau de départ.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+                <span data-i18n="faq_q3">Faut-il avoir de l'expérience ?</span>
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" data-i18n="faq_a3">
+                Non. Nos contenus sont conçus pour être accessibles et accompagner aussi bien les débutants que les personnes ayant déjà de l'expérience.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+                <span data-i18n="faq_q4">Comment acheter un ebook ?</span>
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" data-i18n="faq_a4">
+                Les modalités d'achat seront bientôt disponibles. Nous préparons une solution de paiement simple et adaptée à nos clients.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+                <span data-i18n="faq_q5">Les ebooks sont-ils numériques ?</span>
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" data-i18n="faq_a5">
+                Oui. Nos ebooks sont des documents numériques conçus pour être consultés sur téléphone, tablette ou ordinateur.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+                <span data-i18n="faq_q6">Les contenus sont-ils disponibles en anglais ?</span>
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" data-i18n="faq_a6">
+                Certains contenus seront proposés en français et en anglais afin de toucher un public international.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+                <span data-i18n="faq_q7">Puis-je consulter les ressources à mon rythme ?</span>
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" data-i18n="faq_a7">
+                Oui. Nos ressources numériques sont conçues pour vous permettre d'apprendre à votre rythme et de revenir sur les notions importantes.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+                <span data-i18n="faq_q8">Comment contacter DigitalBoost ?</span>
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer" data-i18n="faq_a8">
+                Vous pouvez nous écrire à l'adresse contact@mydigitalboost.com.
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- A PROPOS -->
+
+<section class="section" id="apropos">
+    <h2 class="section-title" data-i18n="about_title">À propos de DigitalBoost</h2>
+
+    <div class="info-box">
+        <p data-i18n="about_text">
+            DigitalBoost est né d'une ambition simple : rendre l'apprentissage numérique et le développement personnel plus accessibles. Nous souhaitons proposer des ressources utiles, concrètes et de qualité pour aider chacun à apprendre, progresser et réussir.
+        </p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section section-dark" id="contact">
+    <h2 class="section-title" data-i18n="contact_title">Contactez-nous</h2>
+
+    <p class="section-description" data-i18n="contact_text">
+        Une question, une suggestion ou besoin d'informations ? Nous serons heureux de vous lire.
+    </p>
+
+    <div class="info-box">
+        <p>
+            <span data-i18n="contact_email">Adresse e-mail :</span>
+            <br><br>
+            <a class="contact-link" href="mailto:contact@mydigitalboost.com">
+                contact@mydigitalboost.com
+            </a>
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>
+        © <span id="year"></span> DigitalBoost.
+        <span data-i18n="footer_rights">Tous droits réservés.</span>
+    </p>
+    <p data-i18n="footer_slogan">Apprendre • Progresser • Réussir</p>
+</footer>
+
+<script>
+
+/* MENU MOBILE */
+
+function toggleMenu() {
+    document.getElementById("menu").classList.toggle("active");
+}
+
+/* FERMER LE MENU APRÈS UN CLIC */
+
+document.querySelectorAll("#menu a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        document.getElementById("menu").classList.remove("active");
+    });
+});
+
+/* FAQ */
+
+function toggleFaq(button) {
+    const item = button.parentElement;
+    item.classList.toggle("active");
+}
+
+/* LANGUES */
+
+let currentLanguage = "fr";
+
+const translations = {
+
+    fr: {
+        nav_home: "Accueil",
+        nav_training: "Formations",
+        nav_ebooks: "Ebooks",
+        nav_faq: "FAQ",
+        nav_about: "À propos",
+        nav_contact: "Contact",
+
+        hero_tag: "APPRENDRE • PROGRESSER • RÉUSSIR",
+        hero_title: "Construisez votre avenir avec DigitalBoost",
+        hero_text: "Découvrez des ressources pratiques, des ebooks et des formations conçus pour développer vos compétences, améliorer votre quotidien et donner vie à vos ambitions.",
+        hero_button: "Découvrir nos ebooks",
+
+        training_title: "Nos domaines de formation",
+        training_description: "Des ressources accessibles et pratiques pour vous accompagner dans votre évolution personnelle et professionnelle.",
+        training_ai: "Intelligence artificielle",
+        training_ai_text: "Apprenez à utiliser les outils d'intelligence artificielle pour gagner du temps et développer vos possibilités.",
+        training_business: "Business en ligne",
+        training_business_text: "Découvrez les bases du numérique, des produits digitaux et des opportunités du commerce en ligne.",
+        training_career: "Emploi et carrière",
+        training_career_text: "Développez vos compétences professionnelles et apprenez à mieux préparer votre avenir.",
+        training_personal: "Développement personnel",
+        training_personal_text: "Renforcez votre discipline, votre confiance en vous et votre capacité à atteindre vos objectifs.",
+
+        ebooks_title: "Nos ebooks",
+        ebooks_description: "Des guides pratiques pour apprendre, passer à l'action et progresser à votre rythme.",
+        book1_cover: "DISCIPLINE & RÉUSSITE",
+        book1_title: "Discipline & Réussite",
+        book1_text: "Un guide pratique pour construire une discipline durable, développer de bonnes habitudes et avancer vers vos objectifs.",
+        price_label: "Prix de lancement",
+        details_button: "Découvrir le ebook",
+        buy_button: "Achat bientôt disponible",
+        book2_text: "La version anglaise de notre guide pour développer une discipline solide et construire une réussite durable.",
+        book3_text: "Apprenez à comprendre et à utiliser ChatGPT dans votre vie quotidienne et professionnelle.",
+        book4_text: "Learn how to understand and use ChatGPT in your everyday and professional life.",
+        coming_soon: "BIENTÔT DISPONIBLE",
+
+        faq_title: "Questions fréquentes",
+        faq_description: "Retrouvez ici les réponses aux questions les plus courantes concernant DigitalBoost.",
+        faq_q1: "Qu'est-ce que DigitalBoost ?",
+        faq_a1: "DigitalBoost est une plateforme de ressources numériques proposant des ebooks et des formations pratiques pour accompagner votre progression personnelle et professionnelle.",
+        faq_q2: "À qui s'adressent nos ressources ?",
+        faq_a2: "Nos ressources s'adressent aux personnes qui souhaitent apprendre, développer leurs compétences et améliorer leur quotidien, quel que soit leur niveau de départ.",
+        faq_q3: "Faut-il avoir de l'expérience ?",
+        faq_a3: "Non. Nos contenus sont conçus pour être accessibles et accompagner aussi bien les débutants que les personnes ayant déjà de l'expérience.",
+        faq_q4: "Comment acheter un ebook ?",
+        faq_a4: "Les modalités d'achat seront bientôt disponibles. Nous préparons une solution de paiement simple et adaptée à nos clients.",
+        faq_q5: "Les ebooks sont-ils numériques ?",
+        faq_a5: "Oui. Nos ebooks sont des documents numériques conçus pour être consultés sur téléphone, tablette ou ordinateur.",
+        faq_q6: "Les contenus sont-ils disponibles en anglais ?",
+        faq_a6: "Certains contenus seront proposés en français et en anglais afin de toucher un public international.",
+        faq_q7: "Puis-je consulter les ressources à mon rythme ?",
+        faq_a7: "Oui. Nos ressources numériques sont conçues pour vous permettre d'apprendre à votre rythme et de revenir sur les notions importantes.",
+        faq_q8: "Comment contacter DigitalBoost ?",
+        faq_a8: "Vous pouvez nous écrire à l'adresse contact@mydigitalboost.com.",
+
+        about_title: "À propos de DigitalBoost",
+        about_text: "DigitalBoost est né d'une ambition simple : rendre l'apprentissage numérique et le développement personnel plus accessibles. Nous souhaitons proposer des ressources utiles, concrètes et de qualité pour aider chacun à apprendre, progresser et réussir.",
+
+        contact_title: "Contactez-nous",
+        contact_text: "Une question, une suggestion ou besoin d'informations ? Nous serons heureux de vous lire.",
+        contact_email: "Adresse e-mail :",
+
+        footer_rights: "Tous droits réservés.",
+        footer_slogan: "Apprendre • Progresser • Réussir"
+    },
+
+    en: {
+        nav_home: "Home",
+        nav_training: "Training",
+        nav_ebooks: "Ebooks",
+        nav_faq: "FAQ",
+        nav_about: "About",
+        nav_contact: "Contact",
+
+        hero_tag: "LEARN • GROW • SUCCEED",
+        hero_title: "Build your future with DigitalBoost",
+        hero_text: "Discover practical resources, ebooks and training programs designed to develop your skills, improve your daily life and bring your ambitions to life.",
+        hero_button: "Explore our ebooks",
+
+        training_title: "Our learning areas",
+        training_description: "Accessible and practical resources to support your personal and professional growth.",
+        training_ai: "Artificial Intelligence",
+        training_ai_text: "Learn how to use artificial intelligence tools to save time and expand your possibilities.",
+        training_business: "Online Business",
+        training_business_text: "Explore the fundamentals of digital business, digital products and online opportunities.",
+        training_career: "Jobs and Career",
+        training_career_text: "Develop your professional skills and learn how to better prepare for your future.",
+        training_personal: "Personal Development",
+        training_personal_text: "Strengthen your discipline, self-confidence and ability to achieve your goals.",
+
+        ebooks_title: "Our ebooks",
+        ebooks_description: "Practical guides to help you learn, take action and grow at your own pace.",
+        book1_cover: "DISCIPLINE & SUCCESS",
+        book1_title: "Discipline & Success",
+        book1_text: "A practical guide to building lasting discipline, developing positive habits and moving towards your goals.",
+        price_label: "Launch price",
+        details_button: "Discover this ebook",
+        buy_button: "Purchases coming soon",
+        book2_text: "Our English-language guide to building strong discipline and creating lasting success.",
+        book3_text: "Learn how to understand and use ChatGPT in your everyday and professional life.",
+        book4_text: "Learn how to understand and use ChatGPT in your everyday and professional life.",
+        coming_soon: "COMING SOON",
+
+        faq_title: "Frequently Asked Questions",
+        faq_description: "Find answers to the most common questions about DigitalBoost.",
+        faq_q1: "What is DigitalBoost?",
+        faq_a1: "DigitalBoost is a digital learning platform offering ebooks and practical training to support your personal and professional growth.",
+        faq_q2: "Who are our resources for?",
+        faq_a2: "Our resources are designed for people who want to learn, develop their skills and improve their daily lives, whatever their starting level.",
+        faq_q3: "Do I need prior experience?",
+        faq_a3: "No. Our content is designed to be accessible to both beginners and people who already have some experience.",
+        faq_q4: "How can I purchase an ebook?",
+        faq_a4: "Purchase options will be available soon. We are preparing a simple payment solution adapted to our customers.",
+        faq_q5: "Are the ebooks digital?",
+        faq_a5: "Yes. Our ebooks are digital documents designed to be read on a phone, tablet or computer.",
+        faq_q6: "Is content available in English?",
+        faq_a6: "Some of our content will be available in both French and English to reach an international audience.",
+        faq_q7: "Can I study at my own pace?",
+        faq_a7: "Yes. Our digital resources allow you to learn at your own pace and revisit important concepts whenever you need.",
+        faq_q8: "How can I contact DigitalBoost?",
+        faq_a8: "You can write to us at contact@mydigitalboost.com.",
+
+        about_title: "About DigitalBoost",
+        about_text: "DigitalBoost was created with a simple ambition: to make digital learning and personal development more accessible. We aim to provide useful, practical and high-quality resources to help everyone learn, grow and succeed.",
+
+        contact_title: "Contact us",
+        contact_text: "Have a question, a suggestion or need more information? We would be happy to hear from you.",
+        contact_email: "Email address:",
+
+        footer_rights: "All rights reserved.",
+        footer_slogan: "Learn • Grow • Succeed"
+    }
+};
+
+/* MISE A JOUR DES LIENS DES EBOOKS */
+
+function updateProductLinks() {
+    const productUrl = "discipline-reussite.html?lang=" + currentLanguage;
+
+    document.querySelectorAll(".product-link").forEach(function(link) {
+        link.href = productUrl;
+    });
+}
+
+/* CHANGEMENT DE LANGUE */
+
+function changeLanguage() {
+
+    currentLanguage = currentLanguage === "fr" ? "en" : "fr";
+
+    document.documentElement.lang = currentLanguage;
+
+    document.querySelectorAll("[data-i18n]").forEach(function(element) {
+
+        const key = element.getAttribute("data-i18n");
+
+        if (translations[currentLanguage][key]) {
+            element.textContent = translations[currentLanguage][key];
+        }
+
+    });
+
+    document.getElementById("languageBtn").textContent =
+        currentLanguage === "fr" ? "🇬🇧 EN" : "🇫🇷 FR";
+
+    document.getElementById("menu").classList.remove("active");
+
+    document.querySelectorAll(".faq-item").forEach(function(item) {
+        item.classList.remove("active");
+    });
+
+    updateProductLinks();
+}
+
+/* INITIALISATION */
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+updateProductLinks();
+
+</script>
+
+</body>
+</html>
