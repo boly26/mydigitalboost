@@ -9,7 +9,6 @@
 <meta name="description" content="DigitalBoost : ebooks et formations pratiques pour développer vos compétences, réussir et entreprendre dans le numérique.">
 
 <style>
-
 * {
     margin: 0;
     padding: 0;
@@ -113,8 +112,7 @@ nav a:hover {
 .hero {
     padding: 105px 8%;
     text-align: center;
-    background:
-    radial-gradient(circle at top, #123b69, #07152e 65%);
+    background: radial-gradient(circle at top, #123b69, #07152e 65%);
 }
 
 .hero-tag {
@@ -288,6 +286,21 @@ nav a:hover {
     margin-bottom: 13px;
 }
 
+/* TITRE CLIQUABLE */
+
+.ebook-title-link {
+    text-decoration: none;
+    display: inline-block;
+}
+
+.ebook-title-link h3 {
+    transition: 0.3s;
+}
+
+.ebook-title-link:hover h3 {
+    color: var(--blue);
+}
+
 .ebook-info p {
     color: var(--text);
     line-height: 1.6;
@@ -317,6 +330,28 @@ nav a:hover {
     font-size: 25px;
 }
 
+/* BOUTON DECOUVRIR */
+
+.details-button {
+    display: block;
+    width: 100%;
+    margin-top: 18px;
+    padding: 13px;
+    background: transparent;
+    color: var(--blue);
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+    border: 1px solid var(--blue);
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.details-button:hover {
+    background: var(--blue);
+    color: var(--dark);
+}
+
 /* BOUTON ACHETER */
 
 .buy-button {
@@ -333,25 +368,7 @@ nav a:hover {
     border: none;
     border-radius: 9px;
     cursor: not-allowed;
-    transition: all 0.3s ease;
-    box-shadow: 0 4px 12px rgba(255, 212, 59, 0.20);
-    appearance: none;
     opacity: 1;
-}
-
-.buy-button:disabled {
-    background: #ffd43b;
-    color: #07152e;
-    opacity: 1;
-}
-
-.buy-button:hover {
-    background: #ffe477;
-    box-shadow: 0 7px 18px rgba(255, 212, 59, 0.35);
-}
-
-.buy-button:active {
-    transform: scale(0.98);
 }
 
 /* DISPONIBILITE */
@@ -547,13 +564,14 @@ footer a {
     .faq-answer {
         padding: 0 17px 17px;
     }
-
 }
 
 </style>
 </head>
 
 <body>
+
+<!-- HEADER -->
 
 <header>
 
@@ -573,21 +591,15 @@ footer a {
 <nav id="menu">
 
 <a href="#accueil" data-i18n="navHome">Accueil</a>
-
 <a href="#formations" data-i18n="navTraining">Formations</a>
-
 <a href="#ebooks" data-i18n="navBooks">Ebooks</a>
-
 <a href="#faq" data-i18n="navFaq">FAQ</a>
-
 <a href="#apropos" data-i18n="navAbout">À propos</a>
-
 <a href="#contact" data-i18n="navContact">Contact</a>
 
 </nav>
 
 </div>
-
 </header>
 
 <!-- ACCUEIL -->
@@ -663,7 +675,6 @@ Renforcez votre discipline, votre confiance et votre potentiel.
 </div>
 
 </div>
-
 </section>
 
 <!-- EBOOKS -->
@@ -691,7 +702,9 @@ Des ressources pratiques pour apprendre, progresser et réussir.
 
 <div class="ebook-info">
 
+<a href="discipline-reussite.html" class="ebook-title-link">
 <h3 data-i18n="book1Title">Discipline & Réussite</h3>
+</a>
 
 <p data-i18n="book1Text">
 Développez votre discipline, votre constance et votre capacité
@@ -699,9 +712,15 @@ Développez votre discipline, votre constance et votre capacité
 </p>
 
 <div class="ebook-price">
-    <span data-i18n="priceLabel">Prix de lancement</span>
-    <strong data-i18n="bookPrice">2 500 FCFA</strong>
+<span data-i18n="priceLabel">Prix de lancement</span>
+<strong>2 500 FCFA</strong>
 </div>
+
+<a href="discipline-reussite.html"
+class="details-button"
+data-i18n="bookDetails">
+Découvrir le guide
+</a>
 
 <button type="button" class="buy-button" disabled data-i18n="buyNow">
 ACHETER MAINTENANT
@@ -786,7 +805,6 @@ COMING SOON
 </div>
 
 </div>
-
 </section>
 
 <!-- FAQ -->
@@ -884,7 +902,6 @@ Le prix de lancement est de 2 500 FCFA pour la version française et de 7,99 €
 </div>
 
 </div>
-
 </section>
 
 <!-- A PROPOS -->
@@ -908,7 +925,6 @@ ebooks pour aider chacun à apprendre, progresser et construire
 un avenir meilleur.
 
 </div>
-
 </section>
 
 <!-- CONTACT -->
@@ -932,24 +948,19 @@ Nous contacter
 </a>
 
 </div>
-
 </section>
 
 <!-- FOOTER -->
 
 <footer>
 
-<p>
-<strong>DigitalBoost</strong>
-</p>
+<p><strong>DigitalBoost</strong></p>
 
 <p data-i18n="slogan">
 Apprendre • Progresser • Réussir
 </p>
 
-<p>
-DigitalBoost © 2026
-</p>
+<p>DigitalBoost © 2026</p>
 
 <p data-i18n="footerMessage">
 Ta progression commence aujourd'hui !
@@ -965,7 +976,7 @@ function toggleMenu() {
     document.getElementById("menu").classList.toggle("active");
 }
 
-/* FAQ ACCORDEON */
+/* FAQ */
 
 function toggleFaq(button) {
 
@@ -1034,7 +1045,9 @@ book4Title: "ChatGPT for Everyone",
 book4Text: "Learn how to use ChatGPT to improve your learning, work and digital projects.",
 
 priceLabel: "Launch price",
-bookPrice: "€7.99",
+
+bookDetails: "Discover the guide",
+
 buyNow: "BUY NOW",
 
 comingSoon: "COMING SOON",
@@ -1129,7 +1142,9 @@ book4Title: "ChatGPT for Everyone",
 book4Text: "Learn how to use ChatGPT to improve your learning, work and digital projects.",
 
 priceLabel: "Prix de lancement",
-bookPrice: "2 500 FCFA",
+
+bookDetails: "Découvrir le guide",
+
 buyNow: "ACHETER MAINTENANT",
 
 comingSoon: "BIENTÔT DISPONIBLE",
