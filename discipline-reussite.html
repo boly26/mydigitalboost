@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="description" content="Découvrez Discipline & Réussite, le guide pratique DigitalBoost pour développer votre discipline et atteindre vos objectifs.">
 <title>Discipline & Réussite | DigitalBoost</title>
 
 <style>
@@ -34,7 +34,7 @@ header {
 .logo {
     font-size: 23px;
     font-weight: bold;
-    color: #fff;
+    color: white;
 }
 
 .logo span {
@@ -158,11 +158,6 @@ header {
     font-size: 15px;
 }
 
-.btn:disabled {
-    opacity: 0.7;
-    cursor: not-allowed;
-}
-
 .section {
     padding: 60px 7%;
 }
@@ -273,7 +268,7 @@ header {
     max-width: 850px;
     margin: auto;
     text-align: center;
-    background: #fff;
+    background: white;
     padding: 30px;
     border-radius: 12px;
 }
@@ -326,12 +321,13 @@ footer p {
 
     <div class="header-actions">
         <a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a>
-        <button class="lang-btn" onclick="toggleLanguage()">EN</button>
+        <button class="lang-btn" id="languageBtn" onclick="toggleLanguage()">🇬🇧 EN</button>
     </div>
 </header>
 
 <section class="hero">
     <div class="hero-content">
+
         <span class="hero-label"
         data-fr="GUIDE PRATIQUE DE DÉVELOPPEMENT PERSONNEL"
         data-en="PRACTICAL PERSONAL DEVELOPMENT GUIDE">
@@ -339,7 +335,7 @@ footer p {
         </span>
 
         <h1>
-            DISCIPLINE <span>&</span> RÉUSSITE
+            DISCIPLINE <span>&</span> <span data-fr="RÉUSSITE" data-en="SUCCESS">RÉUSSITE</span>
         </h1>
 
         <p
@@ -375,8 +371,10 @@ footer p {
         Construis les habitudes qui te rapprochent de tes objectifs.
         </div>
 
-        <div class="cover-footer">
-            Apprendre • Progresser • Réussir
+        <div class="cover-footer"
+        data-fr="Apprendre • Progresser • Réussir"
+        data-en="Learn • Grow • Succeed">
+        Apprendre • Progresser • Réussir
         </div>
     </div>
 </section>
@@ -417,76 +415,51 @@ footer p {
     <div class="chapters">
 
         <div class="chapter">
-            <span class="chapter-number">CHAPITRE 01</span>
-            <h3 data-fr="Les principes de la réussite personnelle"
-            data-en="The principles of personal success">
-            Les principes de la réussite personnelle
-            </h3>
+            <span class="chapter-number" data-fr="CHAPITRE 01" data-en="CHAPTER 01">CHAPITRE 01</span>
+            <h3 data-fr="Les principes de la réussite personnelle" data-en="The principles of personal success">Les principes de la réussite personnelle</h3>
         </div>
 
         <div class="chapter">
-            <span class="chapter-number">CHAPITRE 02</span>
-            <h3 data-fr="Développer une discipline durable"
-            data-en="Develop lasting discipline">
-            Développer une discipline durable
-            </h3>
+            <span class="chapter-number" data-fr="CHAPITRE 02" data-en="CHAPTER 02">CHAPITRE 02</span>
+            <h3 data-fr="Développer une discipline durable" data-en="Develop lasting discipline">Développer une discipline durable</h3>
         </div>
 
         <div class="chapter">
-            <span class="chapter-number">CHAPITRE 03</span>
-            <h3 data-fr="Surmonter la procrastination"
-            data-en="Overcome procrastination">
-            Surmonter la procrastination
-            </h3>
+            <span class="chapter-number" data-fr="CHAPITRE 03" data-en="CHAPTER 03">CHAPITRE 03</span>
+            <h3 data-fr="Surmonter la procrastination" data-en="Overcome procrastination">Surmonter la procrastination</h3>
         </div>
 
         <div class="chapter">
-            <span class="chapter-number">CHAPITRE 04</span>
-            <h3 data-fr="Construire un état d'esprit de croissance"
-            data-en="Build a growth mindset">
-            Construire un état d'esprit de croissance
-            </h3>
+            <span class="chapter-number" data-fr="CHAPITRE 04" data-en="CHAPTER 04">CHAPITRE 04</span>
+            <h3 data-fr="Construire un état d'esprit de croissance" data-en="Build a growth mindset">Construire un état d'esprit de croissance</h3>
         </div>
 
         <div class="chapter">
-            <span class="chapter-number">CHAPITRE 05</span>
-            <h3 data-fr="Définir des objectifs clairs et réalisables"
-            data-en="Set clear and achievable goals">
-            Définir des objectifs clairs et réalisables
-            </h3>
+            <span class="chapter-number" data-fr="CHAPITRE 05" data-en="CHAPTER 05">CHAPITRE 05</span>
+            <h3 data-fr="Définir des objectifs clairs et réalisables" data-en="Set clear and achievable goals">Définir des objectifs clairs et réalisables</h3>
         </div>
 
         <div class="chapter">
-            <span class="chapter-number">CHAPITRE 06</span>
-            <h3 data-fr="Renforcer la confiance en soi"
-            data-en="Strengthen self-confidence">
-            Renforcer la confiance en soi
-            </h3>
+            <span class="chapter-number" data-fr="CHAPITRE 06" data-en="CHAPTER 06">CHAPITRE 06</span>
+            <h3 data-fr="Renforcer la confiance en soi" data-en="Strengthen self-confidence">Renforcer la confiance en soi</h3>
         </div>
 
         <div class="chapter">
-            <span class="chapter-number">CHAPITRE 07</span>
-            <h3 data-fr="Développer de bonnes habitudes"
-            data-en="Develop good habits">
-            Développer de bonnes habitudes
-            </h3>
+            <span class="chapter-number" data-fr="CHAPITRE 07" data-en="CHAPTER 07">CHAPITRE 07</span>
+            <h3 data-fr="Développer de bonnes habitudes" data-en="Develop good habits">Développer de bonnes habitudes</h3>
         </div>
 
         <div class="chapter">
-            <span class="chapter-number">CHAPITRE 08</span>
-            <h3 data-fr="Commencer une transformation progressive"
-            data-en="Begin a gradual transformation">
-            Commencer une transformation progressive
-            </h3>
+            <span class="chapter-number" data-fr="CHAPITRE 08" data-en="CHAPTER 08">CHAPITRE 08</span>
+            <h3 data-fr="Commencer une transformation progressive" data-en="Begin a gradual transformation">Commencer une transformation progressive</h3>
         </div>
 
     </div>
 </section>
 
 <section class="section benefits">
-    <h2 data-fr="Bien plus qu'un simple ebook"
-    data-en="More than just an ebook">
-    Bien plus qu'un simple ebook
+    <h2 data-fr="Bien plus qu'un simple ebook" data-en="More than just an ebook">
+        Bien plus qu'un simple ebook
     </h2>
 
     <p class="section-intro"
@@ -497,4 +470,142 @@ footer p {
 
     <div class="benefit-list">
 
-        <div class="benef
+        <div class="benefit">
+            <strong data-fr="Une meilleure organisation" data-en="Better organization">Une meilleure organisation</strong>
+            <p data-fr="Apprends à structurer tes journées et à donner une place claire à tes priorités."
+            data-en="Learn to structure your days and give your priorities a clear place.">
+            Apprends à structurer tes journées et à donner une place claire à tes priorités.
+            </p>
+        </div>
+
+        <div class="benefit">
+            <strong data-fr="Une discipline progressive" data-en="Gradual discipline">Une discipline progressive</strong>
+            <p data-fr="Découvre comment installer des habitudes simples et les maintenir dans le temps."
+            data-en="Discover how to build simple habits and maintain them over time.">
+            Découvre comment installer des habitudes simples et les maintenir dans le temps.
+            </p>
+        </div>
+
+        <div class="benefit">
+            <strong data-fr="Un passage à l'action concret" data-en="Practical action">Un passage à l'action concret</strong>
+            <p data-fr="Transforme tes objectifs en petites étapes réalistes et mesurables."
+            data-en="Turn your goals into small, realistic and measurable steps.">
+            Transforme tes objectifs en petites étapes réalistes et mesurables.
+            </p>
+        </div>
+
+        <div class="benefit">
+            <strong data-fr="Une confiance renforcée" data-en="Stronger self-confidence">Une confiance renforcée</strong>
+            <p data-fr="Apprends à reconnaître tes progrès et à avancer malgré les difficultés."
+            data-en="Learn to recognize your progress and keep moving forward despite difficulties.">
+            Apprends à reconnaître tes progrès et à avancer malgré les difficultés.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2 data-fr="À qui s'adresse ce guide ?" data-en="Who is this guide for?">
+        À qui s'adresse ce guide ?
+    </h2>
+
+    <div class="audience">
+        <p data-fr="Ce guide s'adresse à toute personne qui souhaite reprendre le contrôle de ses habitudes, mieux gérer son temps, renforcer sa discipline et avancer vers ses objectifs personnels ou professionnels. Il est accessible aux débutants comme aux personnes qui souhaitent consolider leurs acquis."
+        data-en="This guide is for anyone who wants to take control of their habits, manage their time better, strengthen their discipline and move towards personal or professional goals. It is suitable for beginners as well as those who want to strengthen their existing skills.">
+        Ce guide s'adresse à toute personne qui souhaite reprendre le contrôle de ses habitudes, mieux gérer son temps, renforcer sa discipline et avancer vers ses objectifs personnels ou professionnels. Il est accessible aux débutants comme aux personnes qui souhaitent consolider leurs acquis.
+        </p>
+    </div>
+</section>
+
+<section class="section" id="achat" style="background:#eaf3fb;">
+    <h2 data-fr="Découvre ton prochain niveau" data-en="Take your next step">
+        Découvre ton prochain niveau
+    </h2>
+
+    <p class="section-intro"
+    data-fr="Investis dans tes habitudes et donne-toi les moyens de progresser chaque jour."
+    data-en="Invest in your habits and give yourself the tools to grow every day.">
+    Investis dans tes habitudes et donne-toi les moyens de progresser chaque jour.
+    </p>
+
+    <div class="price-box">
+        <h3 data-fr="Discipline & Réussite" data-en="Discipline & Success">Discipline & Réussite</h3>
+
+        <p data-fr="Prix de lancement" data-en="Launch price">Prix de lancement</p>
+
+        <div class="price" id="productPrice">2 500 FCFA</div>
+
+        <p data-fr="Un guide numérique pratique pour avancer à ton rythme."
+        data-en="A practical digital guide to help you progress at your own pace.">
+        Un guide numérique pratique pour avancer à ton rythme.
+        </p>
+
+        <button class="btn" type="button" disabled
+        data-fr="Achat bientôt disponible"
+        data-en="Purchases coming soon">
+        Achat bientôt disponible
+        </button>
+
+        <p class="notice"
+        data-fr="Les modalités de paiement et de livraison seront annoncées prochainement."
+        data-en="Payment and delivery options will be announced soon.">
+        Les modalités de paiement et de livraison seront annoncées prochainement.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <strong>DigitalBoost</strong>
+    <p data-fr="Apprendre • Progresser • Réussir"
+    data-en="Learn • Grow • Succeed">
+    Apprendre • Progresser • Réussir
+    </p>
+    <p>© <span id="year"></span> DigitalBoost. <span data-fr="Tous droits réservés." data-en="All rights reserved.">Tous droits réservés.</span></p>
+</footer>
+
+<script>
+let currentLanguage = new URLSearchParams(window.location.search).get("lang");
+
+if (currentLanguage !== "en" && currentLanguage !== "fr") {
+    currentLanguage = "fr";
+}
+
+function applyLanguage() {
+    document.documentElement.lang = currentLanguage;
+
+    document.querySelectorAll("[data-fr][data-en]").forEach(function(element) {
+        element.textContent = element.getAttribute("data-" + currentLanguage);
+    });
+
+    document.getElementById("languageBtn").textContent =
+        currentLanguage === "fr" ? "🇬🇧 EN" : "🇫🇷 FR";
+
+    document.getElementById("productPrice").textContent =
+        currentLanguage === "fr" ? "2 500 FCFA" : "7.99 €";
+
+    document.title = currentLanguage === "fr"
+        ? "Discipline & Réussite | DigitalBoost"
+        : "Discipline & Success | DigitalBoost";
+
+    const homeLink = document.querySelector(".header-actions a");
+    homeLink.href = "index.html";
+}
+
+function toggleLanguage() {
+    currentLanguage = currentLanguage === "fr" ? "en" : "fr";
+
+    const newUrl = new URL(window.location.href);
+    newUrl.searchParams.set("lang", currentLanguage);
+    window.history.replaceState({}, "", newUrl);
+
+    applyLanguage();
+}
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+applyLanguage();
+</script>
+
+</body>
+</html>
