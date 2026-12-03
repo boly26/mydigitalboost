@@ -367,6 +367,74 @@ nav a:hover {
     font-weight: bold;
 }
 
+/* FAQ */
+
+.faq-section {
+    background: var(--section);
+}
+
+.faq-container {
+    max-width: 850px;
+    margin: 40px auto 0;
+    text-align: left;
+}
+
+.faq-item {
+    background: var(--card);
+    border: 1px solid #203e66;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.faq-item:hover {
+    border-color: var(--blue);
+}
+
+.faq-question {
+    width: 100%;
+    padding: 20px;
+    background: transparent;
+    color: white;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.faq-question:hover {
+    color: var(--blue);
+}
+
+.faq-icon {
+    color: var(--yellow);
+    font-size: 22px;
+    flex-shrink: 0;
+    transition: transform 0.3s;
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 20px 20px;
+    color: var(--text);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.faq-item.active .faq-answer {
+    display: block;
+}
+
+.faq-item.active .faq-icon {
+    transform: rotate(45deg);
+}
+
 /* ABOUT */
 
 .about-box {
@@ -471,6 +539,15 @@ footer a {
         font-size: 27px;
     }
 
+    .faq-question {
+        font-size: 14px;
+        padding: 17px;
+    }
+
+    .faq-answer {
+        padding: 0 17px 17px;
+    }
+
 }
 
 </style>
@@ -500,6 +577,8 @@ footer a {
 <a href="#formations" data-i18n="navTraining">Formations</a>
 
 <a href="#ebooks" data-i18n="navBooks">Ebooks</a>
+
+<a href="#faq" data-i18n="navFaq">FAQ</a>
 
 <a href="#apropos" data-i18n="navAbout">À propos</a>
 
@@ -624,8 +703,6 @@ Développez votre discipline, votre constance et votre capacité
     <strong data-i18n="bookPrice">2 500 FCFA</strong>
 </div>
 
-<!-- Bouton visuel, à connecter au paiement ultérieurement -->
-
 <button type="button" class="buy-button" disabled data-i18n="buyNow">
 ACHETER MAINTENANT
 </button>
@@ -712,6 +789,104 @@ COMING SOON
 
 </section>
 
+<!-- FAQ -->
+
+<section class="section faq-section" id="faq">
+
+<h2 class="section-title" data-i18n="faqTitle">
+Questions fréquentes
+</h2>
+
+<p class="section-description" data-i18n="faqDescription">
+Tout savoir sur notre ebook Discipline & Réussite.
+</p>
+
+<div class="faq-container">
+
+<div class="faq-item">
+<button class="faq-question" onclick="toggleFaq(this)">
+<span data-i18n="faqQ1">À qui s'adresse cet ebook ?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer" data-i18n="faqA1">
+Cet ebook s'adresse aux personnes de 18 à 50 ans qui souhaitent améliorer leur discipline, renforcer leur confiance, mieux organiser leur quotidien et progresser vers leurs objectifs personnels et professionnels.
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question" onclick="toggleFaq(this)">
+<span data-i18n="faqQ2">Que contient cet ebook ?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer" data-i18n="faqA2">
+Il comprend 8 chapitres consacrés à la réussite, la discipline, la procrastination, l'état d'esprit, les objectifs, la confiance en soi, les habitudes et la transformation personnelle.
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question" onclick="toggleFaq(this)">
+<span data-i18n="faqQ3">L'ebook contient-il des exercices pratiques ?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer" data-i18n="faqA3">
+Oui. Il comprend des exercices, des fiches de réflexion et des missions concrètes pour vous aider à appliquer les enseignements dans votre vie quotidienne.
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question" onclick="toggleFaq(this)">
+<span data-i18n="faqQ4">Qu'est-ce que le programme de 30 jours ?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer" data-i18n="faqA4">
+C'est un programme progressif conçu pour vous aider à mettre en pratique les conseils de l'ebook pendant 30 jours et à observer vos progrès.
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question" onclick="toggleFaq(this)">
+<span data-i18n="faqQ5">Faut-il avoir de l'expérience pour commencer ?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer" data-i18n="faqA5">
+Non. Aucun niveau particulier n'est nécessaire. Le contenu est conçu pour être accessible aux débutants comme aux personnes qui souhaitent approfondir leur développement personnel.
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question" onclick="toggleFaq(this)">
+<span data-i18n="faqQ6">Sur quels appareils puis-je lire l'ebook ?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer" data-i18n="faqA6">
+L'ebook sera au format PDF. Vous pourrez le lire sur un smartphone, une tablette ou un ordinateur avec une application compatible avec les fichiers PDF.
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question" onclick="toggleFaq(this)">
+<span data-i18n="faqQ7">Comment recevrai-je mon ebook après le paiement ?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer" data-i18n="faqA7">
+Les modalités de téléchargement et de réception seront clairement indiquées au moment de l'achat, dès que notre système de paiement sera activé.
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question" onclick="toggleFaq(this)">
+<span data-i18n="faqQ8">Quel est le prix de l'ebook ?</span>
+<span class="faq-icon">+</span>
+</button>
+<div class="faq-answer" data-i18n="faqA8">
+Le prix de lancement est de 2 500 FCFA pour la version française et de 7,99 € pour la version anglaise.
+</div>
+</div>
+
+</div>
+
+</section>
+
 <!-- A PROPOS -->
 
 <section class="section section-dark" id="apropos">
@@ -776,6 +951,10 @@ Apprendre • Progresser • Réussir
 DigitalBoost © 2026
 </p>
 
+<p data-i18n="footerMessage">
+Ta progression commence aujourd'hui !
+</p>
+
 </footer>
 
 <script>
@@ -784,6 +963,22 @@ DigitalBoost © 2026
 
 function toggleMenu() {
     document.getElementById("menu").classList.toggle("active");
+}
+
+/* FAQ ACCORDEON */
+
+function toggleFaq(button) {
+
+    const currentItem = button.parentElement;
+    const allItems = document.querySelectorAll(".faq-item");
+
+    allItems.forEach(item => {
+        if (item !== currentItem) {
+            item.classList.remove("active");
+        }
+    });
+
+    currentItem.classList.toggle("active");
 }
 
 /* LANGUES */
@@ -797,6 +992,7 @@ en: {
 navHome: "Home",
 navTraining: "Training",
 navBooks: "Ebooks",
+navFaq: "FAQ",
 navAbout: "About us",
 navContact: "Contact",
 
@@ -808,7 +1004,6 @@ heroText: "Learn new skills, develop your potential and build your future throug
 heroButton: "Discover our ebooks",
 
 trainingTitle: "Our learning areas",
-
 trainingDescription: "Practical knowledge to develop your skills and seize opportunities in the digital world.",
 
 aiTitle: "Artificial Intelligence",
@@ -844,6 +1039,33 @@ buyNow: "BUY NOW",
 
 comingSoon: "COMING SOON",
 
+faqTitle: "Frequently Asked Questions",
+faqDescription: "Everything you need to know about Discipline & Success.",
+
+faqQ1: "Who is this ebook for?",
+faqA1: "This ebook is designed for people aged 18 to 50 who want to improve their discipline, build confidence, organize their daily lives and make progress towards personal and professional goals.",
+
+faqQ2: "What does this ebook contain?",
+faqA2: "It includes 8 chapters covering success, discipline, procrastination, mindset, goals, self-confidence, habits and personal transformation.",
+
+faqQ3: "Does the ebook include practical exercises?",
+faqA3: "Yes. It includes exercises, reflection worksheets and practical missions to help you apply what you learn in your everyday life.",
+
+faqQ4: "What is the 30-day program?",
+faqA4: "It is a gradual program designed to help you put the ebook's advice into practice over 30 days and observe your progress.",
+
+faqQ5: "Do I need previous experience to get started?",
+faqA5: "No. No particular experience is required. The content is designed for beginners as well as people who want to deepen their personal development.",
+
+faqQ6: "Which devices can I use to read the ebook?",
+faqA6: "The ebook will be provided in PDF format. You will be able to read it on a smartphone, tablet or computer using a compatible PDF reader.",
+
+faqQ7: "How will I receive my ebook after payment?",
+faqA7: "Download and delivery instructions will be clearly provided at checkout once our payment system has been activated.",
+
+faqQ8: "How much does the ebook cost?",
+faqA8: "The launch price is 2,500 FCFA for the French edition and €7.99 for the English edition.",
+
 aboutTitle: "About DigitalBoost",
 
 aboutText: "DigitalBoost is a digital learning platform dedicated to education, online entrepreneurship and personal development. Our mission is to make digital skills accessible to everyone, in French-speaking Africa and around the world. We provide practical resources, training and ebooks to help everyone learn, grow and build a better future.",
@@ -854,7 +1076,9 @@ contactText: "Have a question? Want to learn and grow with DigitalBoost? Our tea
 
 contactButton: "Contact us",
 
-slogan: "Learn • Grow • Succeed"
+slogan: "Learn • Grow • Succeed",
+
+footerMessage: "Your progress starts today!"
 
 },
 
@@ -863,6 +1087,7 @@ fr: {
 navHome: "Accueil",
 navTraining: "Formations",
 navBooks: "Ebooks",
+navFaq: "FAQ",
 navAbout: "À propos",
 navContact: "Contact",
 
@@ -874,7 +1099,6 @@ heroText: "Apprenez de nouvelles compétences, développez votre potentiel et co
 heroButton: "Découvrir nos ebooks",
 
 trainingTitle: "Nos domaines de formation",
-
 trainingDescription: "Des connaissances pratiques pour développer vos compétences et saisir les opportunités du monde numérique.",
 
 aiTitle: "Intelligence artificielle",
@@ -910,6 +1134,33 @@ buyNow: "ACHETER MAINTENANT",
 
 comingSoon: "BIENTÔT DISPONIBLE",
 
+faqTitle: "Questions fréquentes",
+faqDescription: "Tout savoir sur notre ebook Discipline & Réussite.",
+
+faqQ1: "À qui s'adresse cet ebook ?",
+faqA1: "Cet ebook s'adresse aux personnes de 18 à 50 ans qui souhaitent améliorer leur discipline, renforcer leur confiance, mieux organiser leur quotidien et progresser vers leurs objectifs personnels et professionnels.",
+
+faqQ2: "Que contient cet ebook ?",
+faqA2: "Il comprend 8 chapitres consacrés à la réussite, la discipline, la procrastination, l'état d'esprit, les objectifs, la confiance en soi, les habitudes et la transformation personnelle.",
+
+faqQ3: "L'ebook contient-il des exercices pratiques ?",
+faqA3: "Oui. Il comprend des exercices, des fiches de réflexion et des missions concrètes pour vous aider à appliquer les enseignements dans votre vie quotidienne.",
+
+faqQ4: "Qu'est-ce que le programme de 30 jours ?",
+faqA4: "C'est un programme progressif conçu pour vous aider à mettre en pratique les conseils de l'ebook pendant 30 jours et à observer vos progrès.",
+
+faqQ5: "Faut-il avoir de l'expérience pour commencer ?",
+faqA5: "Non. Aucun niveau particulier n'est nécessaire. Le contenu est conçu pour être accessible aux débutants comme aux personnes qui souhaitent approfondir leur développement personnel.",
+
+faqQ6: "Sur quels appareils puis-je lire l'ebook ?",
+faqA6: "L'ebook sera au format PDF. Vous pourrez le lire sur un smartphone, une tablette ou un ordinateur avec une application compatible avec les fichiers PDF.",
+
+faqQ7: "Comment recevrai-je mon ebook après le paiement ?",
+faqA7: "Les modalités de téléchargement et de réception seront clairement indiquées au moment de l'achat, dès que notre système de paiement sera activé.",
+
+faqQ8: "Quel est le prix de l'ebook ?",
+faqA8: "Le prix de lancement est de 2 500 FCFA pour la version française et de 7,99 € pour la version anglaise.",
+
 aboutTitle: "À propos de DigitalBoost",
 
 aboutText: "DigitalBoost est une plateforme numérique dédiée à l'apprentissage, à l'entrepreneuriat en ligne et au développement personnel. Notre mission est de rendre les compétences numériques accessibles à tous, en Afrique francophone et partout dans le monde. Nous proposons des ressources pratiques, des formations et des ebooks pour aider chacun à apprendre, progresser et construire un avenir meilleur.",
@@ -920,7 +1171,9 @@ contactText: "Une question ? Envie d'apprendre et de progresser avec DigitalBoos
 
 contactButton: "Nous contacter",
 
-slogan: "Apprendre • Progresser • Réussir"
+slogan: "Apprendre • Progresser • Réussir",
+
+footerMessage: "Ta progression commence aujourd'hui !"
 
 }
 
@@ -938,7 +1191,9 @@ function changeLanguage() {
 
         const key = element.getAttribute("data-i18n");
 
-        element.textContent = translations[currentLanguage][key];
+        if (translations[currentLanguage][key]) {
+            element.textContent = translations[currentLanguage][key];
+        }
 
     });
 
@@ -946,6 +1201,10 @@ function changeLanguage() {
         currentLanguage === "fr" ? "🇬🇧 EN" : "🇫🇷 FR";
 
     document.getElementById("menu").classList.remove("active");
+
+    document.querySelectorAll(".faq-item").forEach(item => {
+        item.classList.remove("active");
+    });
 
 }
 
