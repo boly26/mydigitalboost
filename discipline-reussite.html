@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Discipline & Réussite | DigitalBoost</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8fc;
+    color: #17243b;
+    line-height: 1.7;
+}
+
+header {
+    background: #071b36;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.logo span {
+    color: #20c5e8;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-actions a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.lang-btn {
+    border: 1px solid #20c5e8;
+    background: transparent;
+    color: white;
+    padding: 8px 13px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.hero {
+    background: linear-gradient(135deg, #071b36, #123c68);
+    color: white;
+    padding: 65px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    flex: 1;
+    min-width: 270px;
+}
+
+.hero h1 {
+    font-size: 39px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #ffd43b;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 22px;
+    color: #e1eaf5;
+}
+
+.hero-label {
+    display: inline-block;
+    background: #163e66;
+    color: #ffd43b;
+    padding: 7px 14px;
+    border-radius: 20px;
+    margin-bottom: 18px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.book-cover {
+    width: 260px;
+    min-height: 350px;
+    background: linear-gradient(145deg, #09264b, #087eaa);
+    border: 3px solid #20c5e8;
+    border-radius: 12px;
+    padding: 25px 18px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    margin: auto;
+}
+
+.book-cover .cover-brand {
+    color: #20c5e8;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.book-cover h2 {
+    color: white;
+    font-size: 29px;
+    line-height: 1.2;
+}
+
+.book-cover h2 span {
+    color: #ffd43b;
+}
+
+.book-cover .cover-subtitle {
+    color: #e5efff;
+    font-size: 13px;
+}
+
+.book-cover .cover-footer {
+    color: white;
+    font-size: 12px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffd43b;
+    color: #071b36;
+    padding: 13px 24px;
+    border-radius: 7px;
+    font-weight: bold;
+    text-decoration: none;
+    border: none;
+    font-size: 15px;
+}
+
+.btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.section {
+    padding: 60px 7%;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 29px;
+    color: #09264b;
+    margin-bottom: 18px;
+}
+
+.section-intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 35px;
+    color: #56647a;
+}
+
+.intro-box {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.chapters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.chapter {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    border-left: 4px solid #20c5e8;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+.chapter-number {
+    color: #0789b4;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.chapter h3 {
+    font-size: 17px;
+    margin-top: 7px;
+}
+
+.benefits {
+    background: #eaf3fb;
+}
+
+.benefit-list {
+    max-width: 850px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.benefit {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.benefit strong {
+    display: block;
+    color: #087eaa;
+    margin-bottom: 7px;
+}
+
+.price-box {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 35px 25px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    border-top: 5px solid #20c5e8;
+}
+
+.price {
+    font-size: 36px;
+    color: #087eaa;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.price-box p {
+    margin-bottom: 15px;
+}
+
+.notice {
+    font-size: 13px;
+    color: #667085;
+    margin-top: 15px;
+}
+
+.audience {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+footer {
+    background: #071b36;
+    color: white;
+    text-align: center;
+    padding: 28px 15px;
+}
+
+footer strong {
+    color: #20c5e8;
+}
+
+footer p {
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+@media(max-width: 650px) {
+    .hero {
+        text-align: center;
+        padding: 45px 6%;
+    }
+
+    .hero h1 {
+        font-size: 31px;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    .section h2 {
+        font-size: 25px;
+    }
+
+    header {
+        padding: 15px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Digital<span>Boost</span></div>
+
+    <div class="header-actions">
+        <a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a>
+        <button class="lang-btn" onclick="toggleLanguage()">EN</button>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="hero-label"
+        data-fr="GUIDE PRATIQUE DE DÉVELOPPEMENT PERSONNEL"
+        data-en="PRACTICAL PERSONAL DEVELOPMENT GUIDE">
+        GUIDE PRATIQUE DE DÉVELOPPEMENT PERSONNEL
+        </span>
+
+        <h1>
+            DISCIPLINE <span>&</span> RÉUSSITE
+        </h1>
+
+        <p
+        data-fr="Construis les habitudes qui te rapprochent de tes objectifs."
+        data-en="Build the habits that bring you closer to your goals.">
+        Construis les habitudes qui te rapprochent de tes objectifs.
+        </p>
+
+        <p
+        data-fr="Découvre comment développer ta discipline, dépasser la procrastination et transformer progressivement tes ambitions en actions concrètes."
+        data-en="Discover how to develop discipline, overcome procrastination and gradually turn your ambitions into concrete actions.">
+        Découvre comment développer ta discipline, dépasser la procrastination et transformer progressivement tes ambitions en actions concrètes.
+        </p>
+
+        <a href="#achat" class="btn"
+        data-fr="Découvrir l'offre"
+        data-en="Explore the offer">
+        Découvrir l'offre
+        </a>
+    </div>
+
+    <div class="book-cover">
+        <div class="cover-brand">DigitalBoost</div>
+
+        <h2>
+            DISCIPLINE<br>
+            <span>& RÉUSSITE</span>
+        </h2>
+
+        <div class="cover-subtitle"
+        data-fr="Construis les habitudes qui te rapprochent de tes objectifs."
+        data-en="Build the habits that bring you closer to your goals.">
+        Construis les habitudes qui te rapprochent de tes objectifs.
+        </div>
+
+        <div class="cover-footer">
+            Apprendre • Progresser • Réussir
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2 data-fr="Pourquoi ce guide ?" data-en="Why this guide?">
+        Pourquoi ce guide ?
+    </h2>
+
+    <div class="intro-box">
+        <p
+        data-fr="La réussite ne repose pas uniquement sur la motivation. Elle se construit à travers des décisions conscientes, des habitudes régulières et des efforts répétés."
+        data-en="Success does not rely on motivation alone. It is built through conscious decisions, consistent habits and repeated effort.">
+        La réussite ne repose pas uniquement sur la motivation. Elle se construit à travers des décisions conscientes, des habitudes régulières et des efforts répétés.
+        </p>
+
+        <br>
+
+        <p
+        data-fr="Ce guide a été conçu pour t'aider à reprendre le contrôle de tes habitudes, mieux organiser ton quotidien et transformer progressivement tes objectifs en actions concrètes."
+        data-en="This guide was designed to help you take control of your habits, organize your daily life and gradually turn your goals into concrete actions.">
+        Ce guide a été conçu pour t'aider à reprendre le contrôle de tes habitudes, mieux organiser ton quotidien et transformer progressivement tes objectifs en actions concrètes.
+        </p>
+    </div>
+</section>
+
+<section class="section" style="background:#fff;">
+    <h2 data-fr="Ce que tu vas apprendre" data-en="What you will learn">
+        Ce que tu vas apprendre
+    </h2>
+
+    <p class="section-intro"
+    data-fr="Un parcours structuré en 8 chapitres pour développer progressivement ton potentiel."
+    data-en="A structured journey through 8 chapters to gradually develop your potential.">
+    Un parcours structuré en 8 chapitres pour développer progressivement ton potentiel.
+    </p>
+
+    <div class="chapters">
+
+        <div class="chapter">
+            <span class="chapter-number">CHAPITRE 01</span>
+            <h3 data-fr="Les principes de la réussite personnelle"
+            data-en="The principles of personal success">
+            Les principes de la réussite personnelle
+            </h3>
+        </div>
+
+        <div class="chapter">
+            <span class="chapter-number">CHAPITRE 02</span>
+            <h3 data-fr="Développer une discipline durable"
+            data-en="Develop lasting discipline">
+            Développer une discipline durable
+            </h3>
+        </div>
+
+        <div class="chapter">
+            <span class="chapter-number">CHAPITRE 03</span>
+            <h3 data-fr="Surmonter la procrastination"
+            data-en="Overcome procrastination">
+            Surmonter la procrastination
+            </h3>
+        </div>
+
+        <div class="chapter">
+            <span class="chapter-number">CHAPITRE 04</span>
+            <h3 data-fr="Construire un état d'esprit de croissance"
+            data-en="Build a growth mindset">
+            Construire un état d'esprit de croissance
+            </h3>
+        </div>
+
+        <div class="chapter">
+            <span class="chapter-number">CHAPITRE 05</span>
+            <h3 data-fr="Définir des objectifs clairs et réalisables"
+            data-en="Set clear and achievable goals">
+            Définir des objectifs clairs et réalisables
+            </h3>
+        </div>
+
+        <div class="chapter">
+            <span class="chapter-number">CHAPITRE 06</span>
+            <h3 data-fr="Renforcer la confiance en soi"
+            data-en="Strengthen self-confidence">
+            Renforcer la confiance en soi
+            </h3>
+        </div>
+
+        <div class="chapter">
+            <span class="chapter-number">CHAPITRE 07</span>
+            <h3 data-fr="Développer de bonnes habitudes"
+            data-en="Develop good habits">
+            Développer de bonnes habitudes
+            </h3>
+        </div>
+
+        <div class="chapter">
+            <span class="chapter-number">CHAPITRE 08</span>
+            <h3 data-fr="Commencer une transformation progressive"
+            data-en="Begin a gradual transformation">
+            Commencer une transformation progressive
+            </h3>
+        </div>
+
+    </div>
+</section>
+
+<section class="section benefits">
+    <h2 data-fr="Bien plus qu'un simple ebook"
+    data-en="More than just an ebook">
+    Bien plus qu'un simple ebook
+    </h2>
+
+    <p class="section-intro"
+    data-fr="Tu disposeras d'outils concrets pour passer de la lecture à la mise en pratique."
+    data-en="You will have practical tools to move from reading to taking action.">
+    Tu disposeras d'outils concrets pour passer de la lecture à la mise en pratique.
+    </p>
+
+    <div class="benefit-list">
+
+        <div class="benef
