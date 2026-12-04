@@ -1,7 +1,14 @@
-<!DOCTYPE html><html lang="fr">
+<!DOCTYPE html>
+<html lang="fr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="MyDigitalBoost : ebooks et formations pratiques pour développer vos compétences, réussir et entreprendre dans le numérique."><meta name="theme-color" content="#071426"><title>MyDigitalBoost | Apprendre • Progresser • Réussir</title><style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MyDigitalBoost : ebooks et formations pratiques pour développer vos compétences, réussir et entreprendre dans le numérique.">
+<meta name="theme-color" content="#071426">
+
+<title>MyDigitalBoost | Apprendre • Progresser • Réussir</title>
+
+<style>
 :root {
     --navy: #071426;
     --blue: #0878d1;
@@ -19,9 +26,7 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
     font-family: Arial, Helvetica, sans-serif;
@@ -30,9 +35,7 @@ body {
     line-height: 1.6;
 }
 
-a {
-    text-decoration: none;
-}
+a { text-decoration: none; }
 
 header {
     background: var(--navy);
@@ -63,9 +66,7 @@ header {
     color: white;
 }
 
-.logo strong {
-    color: var(--yellow);
-}
+.logo strong { color: var(--yellow); }
 
 nav {
     display: flex;
@@ -80,9 +81,7 @@ nav a {
     font-weight: bold;
 }
 
-nav a:hover {
-    color: var(--yellow);
-}
+nav a:hover { color: var(--yellow); }
 
 .language-button {
     border: 1px solid var(--yellow);
@@ -106,9 +105,7 @@ nav a:hover {
     margin-bottom: 20px;
 }
 
-.hero h1 span {
-    color: var(--yellow);
-}
+.hero h1 span { color: var(--yellow); }
 
 .hero p {
     max-width: 750px;
@@ -132,9 +129,7 @@ nav a:hover {
     transform: translateY(-2px);
 }
 
-section {
-    padding: 70px 7%;
-}
+section { padding: 70px 7%; }
 
 .section-title {
     text-align: center;
@@ -167,9 +162,7 @@ section {
     transition: 0.3s;
 }
 
-.card:hover {
-    transform: translateY(-5px);
-}
+.card:hover { transform: translateY(-5px); }
 
 .card h3 {
     color: var(--blue);
@@ -188,9 +181,7 @@ section {
     margin: 18px 0;
 }
 
-.card .button {
-    margin-top: 15px;
-}
+.card .button { margin-top: 15px; }
 
 .coming-soon {
     display: inline-block;
@@ -203,9 +194,7 @@ section {
     font-weight: bold;
 }
 
-.about {
-    background: white;
-}
+.about { background: white; }
 
 .about-content {
     max-width: 850px;
@@ -218,9 +207,7 @@ section {
     color: var(--muted);
 }
 
-.benefits {
-    background: #edf5fc;
-}
+.benefits { background: #edf5fc; }
 
 .faq-container {
     max-width: 850px;
@@ -304,9 +291,7 @@ footer {
     font-size: 14px;
 }
 
-.footer-column a:hover {
-    color: var(--yellow);
-}
+.footer-column a:hover { color: var(--yellow); }
 
 .footer-bottom {
     border-top: 1px solid #26384b;
@@ -327,391 +312,345 @@ footer {
         gap: 12px;
     }
 
-    nav a {
-        font-size: 13px;
-    }
+    nav a { font-size: 13px; }
 
-    .hero {
-        padding: 70px 6%;
-    }
+    .hero { padding: 70px 6%; }
 
-    .hero h1 {
-        font-size: 31px;
-    }
+    .hero h1 { font-size: 31px; }
 
-    section {
-        padding: 55px 6%;
-    }
+    section { padding: 55px 6%; }
 }
-</style></head><body><header>
+</style>
+</head>
+
+<body>
+
+<header>
     <a href="index.html" class="logo">
         <img src="logo-digitalboost.png" alt="Logo MyDigitalBoost">
         <span>My<strong>DigitalBoost</strong></span>
-    </a><nav>
-    <a href="#accueil" data-fr="Accueil" data-en="Home">Accueil</a>
-    <a href="#formations" data-fr="Formations" data-en="Training">Formations</a>
-    <a href="#ebooks" data-fr="Ebooks" data-en="Ebooks">Ebooks</a>
-    <a href="#apropos" data-fr="À propos" data-en="About">À propos</a>
-    <a href="#faq" data-fr="FAQ" data-en="FAQ">FAQ</a>
-    <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+    </a>
 
-    <button class="language-button" onclick="changeLanguage()" id="languageButton">
-        EN
-    </button>
-</nav>
+    <nav>
+        <a href="#accueil" data-fr="Accueil" data-en="Home">Accueil</a>
+        <a href="#formations" data-fr="Formations" data-en="Training">Formations</a>
+        <a href="#ebooks" data-fr="Ebooks" data-en="Ebooks">Ebooks</a>
+        <a href="#apropos" data-fr="À propos" data-en="About">À propos</a>
+        <a href="#faq" data-fr="FAQ" data-en="FAQ">FAQ</a>
+        <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+        <button class="language-button" onclick="changeLanguage()" id="languageButton">EN</button>
+    </nav>
+</header>
 
-</header><main><section class="hero" id="accueil">
+<main>
+
+<section class="hero" id="accueil">
     <h1 data-fr="Apprendre. Progresser. <span>Réussir.</span>"
         data-en="Learn. Grow. <span>Succeed.</span>">
         Apprendre. Progresser. <span>Réussir.</span>
-    </h1><p data-fr="Découvrez des ebooks et des formations pratiques pour développer vos compétences, renforcer votre potentiel et construire votre réussite."
-   data-en="Discover practical ebooks and training programs to develop your skills, strengthen your potential and build your success.">
-   Découvrez des ebooks et des formations pratiques pour développer vos compétences, renforcer votre potentiel et construire votre réussite.
-</p>
+    </h1>
 
-<a href="#ebooks" class="button"
-   data-fr="Découvrir nos ebooks"
-   data-en="Explore our ebooks">
-   Découvrir nos ebooks
-</a>
+    <p data-fr="Découvrez des ebooks et des formations pratiques pour développer vos compétences, renforcer votre potentiel et construire votre réussite."
+       data-en="Discover practical ebooks and training programs to develop your skills, strengthen your potential and build your success.">
+       Découvrez des ebooks et des formations pratiques pour développer vos compétences, renforcer votre potentiel et construire votre réussite.
+    </p>
 
-</section><section id="formations">
+    <a href="#ebooks" class="button"
+       data-fr="Découvrir nos ebooks"
+       data-en="Explore our ebooks">
+       Découvrir nos ebooks
+    </a>
+</section>
+
+<section id="formations">
     <div class="section-title">
-        <h2 data-fr="Nos domaines de formation" data-en="Our Training Areas">
-            Nos domaines de formation
-        </h2>
+        <h2 data-fr="Nos domaines de formation" data-en="Our Training Areas">Nos domaines de formation</h2>
         <p data-fr="Des ressources accessibles pour apprendre de nouvelles compétences et avancer dans vos projets."
            data-en="Accessible resources to learn new skills and move forward with your projects.">
            Des ressources accessibles pour apprendre de nouvelles compétences et avancer dans vos projets.
         </p>
-    </div><div class="cards">
-    <div class="card">
-        <h3 data-fr="Intelligence artificielle" data-en="Artificial Intelligence">
-            Intelligence artificielle
-        </h3>
-        <p data-fr="Apprenez à utiliser les outils d'intelligence artificielle pour gagner du temps, créer et travailler plus efficacement."
-           data-en="Learn how to use artificial intelligence tools to save time, create and work more efficiently.">
-           Apprenez à utiliser les outils d'intelligence artificielle pour gagner du temps, créer et travailler plus efficacement.
-        </p>
     </div>
 
-    <div class="card">
-        <h3 data-fr="Business en ligne" data-en="Online Business">
-            Business en ligne
-        </h3>
-        <p data-fr="Découvrez les bases du numérique, des produits digitaux et des opportunités d'entrepreneuriat en ligne."
-           data-en="Discover the fundamentals of digital business, digital products and online entrepreneurship opportunities.">
-           Découvrez les bases du numérique, des produits digitaux et des opportunités d'entrepreneuriat en ligne.
-        </p>
-    </div>
+    <div class="cards">
+        <div class="card">
+            <h3 data-fr="Intelligence artificielle" data-en="Artificial Intelligence">Intelligence artificielle</h3>
+            <p data-fr="Apprenez à utiliser les outils d'intelligence artificielle pour gagner du temps, créer et travailler plus efficacement."
+               data-en="Learn how to use artificial intelligence tools to save time, create and work more efficiently.">
+               Apprenez à utiliser les outils d'intelligence artificielle pour gagner du temps, créer et travailler plus efficacement.
+            </p>
+        </div>
 
-    <div class="card">
-        <h3 data-fr="Carrière et emploi" data-en="Career and Employment">
-            Carrière et emploi
-        </h3>
-        <p data-fr="Développez vos compétences professionnelles et améliorez votre préparation au monde du travail."
-           data-en="Develop your professional skills and improve your preparation for the world of work.">
-           Développez vos compétences professionnelles et améliorez votre préparation au monde du travail.
-        </p>
-    </div>
-</div>
+        <div class="card">
+            <h3 data-fr="Business en ligne" data-en="Online Business">Business en ligne</h3>
+            <p data-fr="Découvrez les bases du numérique, des produits digitaux et des opportunités d'entrepreneuriat en ligne."
+               data-en="Discover the fundamentals of digital business, digital products and online entrepreneurship opportunities.">
+               Découvrez les bases du numérique, des produits digitaux et des opportunités d'entrepreneuriat en ligne.
+            </p>
+        </div>
 
-</section><section id="ebooks" class="benefits">
+        <div class="card">
+            <h3 data-fr="Carrière et emploi" data-en="Career and Employment">Carrière et emploi</h3>
+            <p data-fr="Développez vos compétences professionnelles et améliorez votre préparation au monde du travail."
+               data-en="Develop your professional skills and improve your preparation for the world of work.">
+               Développez vos compétences professionnelles et améliorez votre préparation au monde du travail.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="ebooks" class="benefits">
     <div class="section-title">
         <h2 data-fr="Nos ebooks" data-en="Our Ebooks">Nos ebooks</h2>
         <p data-fr="Des guides pratiques conçus pour vous aider à passer de la connaissance à l'action."
            data-en="Practical guides designed to help you turn knowledge into action.">
            Des guides pratiques conçus pour vous aider à passer de la connaissance à l'action.
         </p>
-    </div><div class="cards">
-
-    <div class="card">
-        <h3 data-fr="Discipline & Réussite" data-en="Discipline & Success">
-            Discipline & Réussite
-        </h3>
-
-        <p data-fr="Un guide pratique pour développer votre discipline, renforcer votre mentalité et avancer vers vos objectifs."
-           data-en="A practical guide to developing discipline, strengthening your mindset and moving towards your goals.">
-           Un guide pratique pour développer votre discipline, renforcer votre mentalité et avancer vers vos objectifs.
-        </p>
-
-        <div class="price" data-fr="2 500 FCFA" data-en="€7.99">
-            2 500 FCFA
-        </div>
-
-        <a href="discipline-reussite.html?lang=fr" class="button"
-           data-fr="Découvrir le guide"
-           data-en="Discover the guide">
-           Découvrir le guide
-        </a>
     </div>
 
-    <div class="card">
-        <h3>Discipline & Success</h3>
+    <div class="cards">
 
-        <p data-fr="L'édition anglaise de notre guide pour développer votre discipline et atteindre vos objectifs."
-           data-en="The English edition of our guide to developing discipline and achieving your goals.">
-           L'édition anglaise de notre guide pour développer votre discipline et atteindre vos objectifs.
+        <div class="card">
+            <h3 data-fr="Discipline & Réussite" data-en="Discipline & Success">Discipline & Réussite</h3>
+            <p data-fr="Un guide pratique pour développer votre discipline, renforcer votre mentalité et avancer vers vos objectifs."
+               data-en="A practical guide to developing discipline, strengthening your mindset and moving towards your goals.">
+               Un guide pratique pour développer votre discipline, renforcer votre mentalité et avancer vers vos objectifs.
+            </p>
+            <div class="price" data-fr="2 500 FCFA" data-en="€7.99">2 500 FCFA</div>
+            <a href="discipline-reussite.html?lang=fr" class="button"
+               data-fr="Découvrir le guide" data-en="Discover the guide">
+               Découvrir le guide
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Discipline & Success</h3>
+            <p data-fr="L'édition anglaise de notre guide pour développer votre discipline et atteindre vos objectifs."
+               data-en="The English edition of our guide to developing discipline and achieving your goals.">
+               L'édition anglaise de notre guide pour développer votre discipline et atteindre vos objectifs.
+            </p>
+            <div class="price">€7.99</div>
+            <span class="coming-soon" data-fr="Bientôt disponible" data-en="Coming soon">Bientôt disponible</span>
+        </div>
+
+        <div class="card">
+            <h3 data-fr="ChatGPT pour tous" data-en="ChatGPT for Everyone">ChatGPT pour tous</h3>
+            <p data-fr="Un guide accessible pour comprendre ChatGPT et apprendre à l'utiliser dans votre vie quotidienne et professionnelle."
+               data-en="An accessible guide to understanding ChatGPT and learning how to use it in your daily and professional life.">
+               Un guide accessible pour comprendre ChatGPT et apprendre à l'utiliser dans votre vie quotidienne et professionnelle.
+            </p>
+            <div class="price" data-fr="Bientôt disponible" data-en="Coming soon">Bientôt disponible</div>
+            <span class="coming-soon" data-fr="En préparation" data-en="In preparation">En préparation</span>
+        </div>
+
+        <div class="card">
+            <h3>ChatGPT for Everyone</h3>
+            <p data-fr="L'édition anglaise de notre futur guide pratique consacré à ChatGPT."
+               data-en="The English edition of our upcoming practical guide to ChatGPT.">
+               L'édition anglaise de notre futur guide pratique consacré à ChatGPT.
+            </p>
+            <div class="price">Coming soon</div>
+            <span class="coming-soon">Coming soon</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="apropos">
+    <div class="section-title">
+        <h2 data-fr="À propos de MyDigitalBoost" data-en="About MyDigitalBoost">À propos de MyDigitalBoost</h2>
+    </div>
+
+    <div class="about-content">
+        <p data-fr="MyDigitalBoost est un projet dédié à l'apprentissage, au développement personnel et à l'entrepreneuriat numérique."
+           data-en="MyDigitalBoost is a project dedicated to learning, personal development and digital entrepreneurship.">
+           MyDigitalBoost est un projet dédié à l'apprentissage, au développement personnel et à l'entrepreneuriat numérique.
         </p>
 
-        <div class="price">€7.99</div>
+        <p data-fr="Notre ambition est de rendre les connaissances pratiques plus accessibles grâce à des ebooks et des formations conçus pour accompagner votre progression."
+           data-en="Our ambition is to make practical knowledge more accessible through ebooks and training programs designed to support your progress.">
+           Notre ambition est de rendre les connaissances pratiques plus accessibles grâce à des ebooks et des formations conçus pour accompagner votre progression.
+        </p>
 
-        <span class="coming-soon"
-              data-fr="Bientôt disponible"
-              data-en="Coming soon">
-            Bientôt disponible
+        <p><strong>Apprendre • Progresser • Réussir</strong></p>
+    </div>
+</section>
+
+<section class="benefits">
+    <div class="section-title">
+        <h2 data-fr="Pourquoi choisir nos ressources ?" data-en="Why Choose Our Resources?">Pourquoi choisir nos ressources ?</h2>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h3 data-fr="Pratique" data-en="Practical">Pratique</h3>
+            <p data-fr="Des contenus orientés vers l'action et l'application concrète."
+               data-en="Content focused on action and practical application.">
+               Des contenus orientés vers l'action et l'application concrète.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3 data-fr="Accessible" data-en="Accessible">Accessible</h3>
+            <p data-fr="Des ressources conçues pour être comprises et utilisées progressivement."
+               data-en="Resources designed to be understood and used step by step.">
+               Des ressources conçues pour être comprises et utilisées progressivement.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3 data-fr="Utile" data-en="Useful">Utile</h3>
+            <p data-fr="Des connaissances pour vous aider à développer vos capacités et vos projets."
+               data-en="Knowledge to help you develop your abilities and projects.">
+               Des connaissances pour vous aider à développer vos capacités et vos projets.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="faq">
+    <div class="section-title">
+        <h2 data-fr="Questions fréquentes" data-en="Frequently Asked Questions">Questions fréquentes</h2>
+    </div>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)"
+                data-fr="Que propose MyDigitalBoost ?"
+                data-en="What does MyDigitalBoost offer?">
+                Que propose MyDigitalBoost ?
+            </button>
+            <div class="faq-answer"
+                data-fr="MyDigitalBoost propose des ebooks et des formations numériques dans les domaines de l'intelligence artificielle, du business en ligne, de la carrière et du développement personnel."
+                data-en="MyDigitalBoost offers ebooks and digital training in artificial intelligence, online business, career development and personal development.">
+                MyDigitalBoost propose des ebooks et des formations numériques dans les domaines de l'intelligence artificielle, du business en ligne, de la carrière et du développement personnel.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)"
+                data-fr="Les ebooks sont-ils disponibles en anglais ?"
+                data-en="Are the ebooks available in English?">
+                Les ebooks sont-ils disponibles en anglais ?
+            </button>
+            <div class="faq-answer"
+                data-fr="Certains contenus seront proposés en français et en anglais afin de toucher un public plus large."
+                data-en="Some content will be available in both French and English to reach a wider audience.">
+                Certains contenus seront proposés en français et en anglais afin de toucher un public plus large.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)"
+                data-fr="Comment contacter MyDigitalBoost ?"
+                data-en="How can I contact MyDigitalBoost?">
+                Comment contacter MyDigitalBoost ?
+            </button>
+            <div class="faq-answer"
+                data-fr="Vous pouvez nous contacter par email à contact@mydigitalboost.com."
+                data-en="You can contact us by email at contact@mydigitalboost.com.">
+                Vous pouvez nous contacter par email à contact@mydigitalboost.com.
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleFAQ(this)"
+                data-fr="Comment acheter un ebook ?"
+                data-en="How can I buy an ebook?">
+                Comment acheter un ebook ?
+            </button>
+            <div class="faq-answer"
+                data-fr="Les modalités de paiement et de livraison numérique seront communiquées lorsque le système de commande sera opérationnel."
+                data-en="Payment and digital delivery details will be provided once the ordering system is operational.">
+                Les modalités de paiement et de livraison numérique seront communiquées lorsque le système de commande sera opérationnel.
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 data-fr="Contactez-nous" data-en="Contact Us">Contactez-nous</h2>
+    <p data-fr="Une question ou une demande d'information ? Écrivez-nous."
+       data-en="Have a question or need more information? Write to us.">
+       Une question ou une demande d'information ? Écrivez-nous.
+    </p>
+    <p><a href="mailto:contact@mydigitalboost.com">contact@mydigitalboost.com</a></p>
+</section>
+
+</main>
+
+<footer>
+    <div class="footer-content">
+
+        <div class="footer-column">
+            <h3>MyDigitalBoost</h3>
+            <p data-fr="Apprendre • Progresser • Réussir. Des ressources numériques pour construire votre avenir."
+               data-en="Learn • Grow • Succeed. Digital resources to help build your future.">
+               Apprendre • Progresser • Réussir. Des ressources numériques pour construire votre avenir.
+            </p>
+        </div>
+
+        <div class="footer-column">
+            <h3 data-fr="Navigation" data-en="Navigation">Navigation</h3>
+            <a href="#accueil" data-fr="Accueil" data-en="Home">Accueil</a>
+            <a href="#formations" data-fr="Formations" data-en="Training">Formations</a>
+            <a href="#ebooks" data-fr="Ebooks" data-en="Ebooks">Ebooks</a>
+            <a href="#apropos" data-fr="À propos" data-en="About">À propos</a>
+            <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+        </div>
+
+        <div class="footer-column">
+            <h3 data-fr="Informations légales" data-en="Legal Information">Informations légales</h3>
+
+            <a href="conditions-vente.html"
+               data-fr="Conditions générales de vente"
+               data-en="Terms and Conditions">
+               Conditions générales de vente
+            </a>
+
+            <a href="politique-confidentialite.html"
+               data-fr="Politique de confidentialité"
+               data-en="Privacy Policy">
+               Politique de confidentialité
+            </a>
+
+            <a href="politique-remboursement.html"
+               data-fr="Politique de remboursement"
+               data-en="Refund Policy">
+               Politique de remboursement
+            </a>
+
+            <a href="mention-legales.html"
+               data-fr="Mentions légales"
+               data-en="Legal Notice">
+               Mentions légales
+            </a>
+        </div>
+
+        <div class="footer-column">
+            <h3 data-fr="Nous contacter" data-en="Contact Us">Nous contacter</h3>
+            <a href="mailto:contact@mydigitalboost.com">contact@mydigitalboost.com</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © <span id="year"></span> MyDigitalBoost.
+        <span data-fr="Tous droits réservés." data-en="All rights reserved.">
+            Tous droits réservés.
         </span>
     </div>
+</footer>
 
-    <div class="card">
-        <h3 data-fr="ChatGPT pour tous" data-en="ChatGPT for Everyone">
-            ChatGPT pour tous
-        </h3>
-
-        <p data-fr="Un guide accessible pour comprendre ChatGPT et apprendre à l'utiliser dans votre vie quotidienne et professionnelle."
-           data-en="An accessible guide to understanding ChatGPT and learning how to use it in your daily and professional life.">
-           Un guide accessible pour comprendre ChatGPT et apprendre à l'utiliser dans votre vie quotidienne et professionnelle.
-        </p>
-
-        <div class="price" data-fr="Bientôt disponible" data-en="Coming soon">
-            Bientôt disponible
-        </div>
-
-        <span class="coming-soon"
-              data-fr="En préparation"
-              data-en="In preparation">
-            En préparation
-        </span>
-    </div>
-
-    <div class="card">
-        <h3>ChatGPT for Everyone</h3>
-
-        <p data-fr="L'édition anglaise de notre futur guide pratique consacré à ChatGPT."
-           data-en="The English edition of our upcoming practical guide to ChatGPT.">
-           L'édition anglaise de notre futur guide pratique consacré à ChatGPT.
-        </p>
-
-        <div class="price">Coming soon</div>
-
-        <span class="coming-soon">Coming soon</span>
-    </div>
-
-</div>
-
-</section><section class="about" id="apropos">
-    <div class="section-title">
-        <h2 data-fr="À propos de MyDigitalBoost" data-en="About MyDigitalBoost">
-            À propos de MyDigitalBoost
-        </h2>
-    </div><div class="about-content">
-    <p data-fr="MyDigitalBoost est un projet dédié à l'apprentissage, au développement personnel et à l'entrepreneuriat numérique."
-       data-en="MyDigitalBoost is a project dedicated to learning, personal development and digital entrepreneurship.">
-       MyDigitalBoost est un projet dédié à l'apprentissage, au développement personnel et à l'entrepreneuriat numérique.
-    </p>
-
-    <p data-fr="Notre ambition est de rendre les connaissances pratiques plus accessibles grâce à des ebooks et des formations conçus pour accompagner votre progression."
-       data-en="Our ambition is to make practical knowledge more accessible through ebooks and training programs designed to support your progress.">
-       Notre ambition est de rendre les connaissances pratiques plus accessibles grâce à des ebooks et des formations conçus pour accompagner votre progression.
-    </p>
-
-    <p><strong>Apprendre • Progresser • Réussir</strong></p>
-</div>
-
-</section><section class="benefits">
-    <div class="section-title">
-        <h2 data-fr="Pourquoi choisir nos ressources ?" data-en="Why Choose Our Resources?">
-            Pourquoi choisir nos ressources ?
-        </h2>
-    </div><div class="cards">
-    <div class="card">
-        <h3 data-fr="Pratique" data-en="Practical">Pratique</h3>
-        <p data-fr="Des contenus orientés vers l'action et l'application concrète."
-           data-en="Content focused on action and practical application.">
-           Des contenus orientés vers l'action et l'application concrète.
-        </p>
-    </div>
-
-    <div class="card">
-        <h3 data-fr="Accessible" data-en="Accessible">Accessible</h3>
-        <p data-fr="Des ressources conçues pour être comprises et utilisées progressivement."
-           data-en="Resources designed to be understood and used step by step.">
-           Des ressources conçues pour être comprises et utilisées progressivement.
-        </p>
-    </div>
-
-    <div class="card">
-        <h3 data-fr="Utile" data-en="Useful">Utile</h3>
-        <p data-fr="Des connaissances pour vous aider à développer vos capacités et vos projets."
-           data-en="Knowledge to help you develop your abilities and projects.">
-           Des connaissances pour vous aider à développer vos capacités et vos projets.
-        </p>
-    </div>
-</div>
-
-</section><section id="faq">
-    <div class="section-title">
-        <h2 data-fr="Questions fréquentes" data-en="Frequently Asked Questions">
-            Questions fréquentes
-        </h2>
-    </div><div class="faq-container">
-
-    <div class="faq-item">
-        <button class="faq-question" onclick="toggleFAQ(this)"
-            data-fr="Que propose MyDigitalBoost ?"
-            data-en="What does MyDigitalBoost offer?">
-            Que propose MyDigitalBoost ?
-        </button>
-
-        <div class="faq-answer"
-            data-fr="MyDigitalBoost propose des ebooks et des formations numériques dans les domaines de l'intelligence artificielle, du business en ligne, de la carrière et du développement personnel."
-            data-en="MyDigitalBoost offers ebooks and digital training in artificial intelligence, online business, career development and personal development.">
-            MyDigitalBoost propose des ebooks et des formations numériques dans les domaines de l'intelligence artificielle, du business en ligne, de la carrière et du développement personnel.
-        </div>
-    </div>
-
-    <div class="faq-item">
-        <button class="faq-question" onclick="toggleFAQ(this)"
-            data-fr="Les ebooks sont-ils disponibles en anglais ?"
-            data-en="Are the ebooks available in English?">
-            Les ebooks sont-ils disponibles en anglais ?
-        </button>
-
-        <div class="faq-answer"
-            data-fr="Certains contenus seront proposés en français et en anglais afin de toucher un public plus large."
-            data-en="Some content will be available in both French and English to reach a wider audience.">
-            Certains contenus seront proposés en français et en anglais afin de toucher un public plus large.
-        </div>
-    </div>
-
-    <div class="faq-item">
-        <button class="faq-question" onclick="toggleFAQ(this)"
-            data-fr="Comment contacter MyDigitalBoost ?"
-            data-en="How can I contact MyDigitalBoost?">
-            Comment contacter MyDigitalBoost ?
-        </button>
-
-        <div class="faq-answer"
-            data-fr="Vous pouvez nous contacter par email à contact@mydigitalboost.com."
-            data-en="You can contact us by email at contact@mydigitalboost.com.">
-            Vous pouvez nous contacter par email à contact@mydigitalboost.com.
-        </div>
-    </div>
-
-    <div class="faq-item">
-        <button class="faq-question" onclick="toggleFAQ(this)"
-            data-fr="Comment acheter un ebook ?"
-            data-en="How can I buy an ebook?">
-            Comment acheter un ebook ?
-        </button>
-
-        <div class="faq-answer"
-            data-fr="Les modalités de paiement et de livraison numérique seront communiquées lorsque le système de commande sera opérationnel."
-            data-en="Payment and digital delivery details will be provided once the ordering system is operational.">
-            Les modalités de paiement et de livraison numérique seront communiquées lorsque le système de commande sera opérationnel.
-        </div>
-    </div>
-
-</div>
-
-</section><section class="contact" id="contact">
-    <h2 data-fr="Contactez-nous" data-en="Contact Us">Contactez-nous</h2><p data-fr="Une question ou une demande d'information ? Écrivez-nous."
-   data-en="Have a question or need more information? Write to us.">
-   Une question ou une demande d'information ? Écrivez-nous.
-</p>
-
-<p>
-    <a href="mailto:contact@mydigitalboost.com">
-        contact@mydigitalboost.com
-    </a>
-</p>
-
-</section></main><footer>
-    <div class="footer-content">    <div class="footer-column">
-        <h3>MyDigitalBoost</h3>
-
-        <p data-fr="Apprendre • Progresser • Réussir. Des ressources numériques pour construire votre avenir."
-           data-en="Learn • Grow • Succeed. Digital resources to help build your future.">
-           Apprendre • Progresser • Réussir. Des ressources numériques pour construire votre avenir.
-        </p>
-    </div>
-
-    <div class="footer-column">
-        <h3 data-fr="Navigation" data-en="Navigation">Navigation</h3>
-
-        <a href="#accueil" data-fr="Accueil" data-en="Home">Accueil</a>
-        <a href="#formations" data-fr="Formations" data-en="Training">Formations</a>
-        <a href="#ebooks" data-fr="Ebooks" data-en="Ebooks">Ebooks</a>
-        <a href="#apropos" data-fr="À propos" data-en="About">À propos</a>
-        <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
-    </div>
-
-    <div class="footer-column">
-        <h3 data-fr="Informations légales" data-en="Legal Information">
-            Informations légales
-        </h3>
-
-        <a href="conditions-vente.html"
-           data-fr="Conditions générales de vente"
-           data-en="Terms and Conditions">
-           Conditions générales de vente
-        </a>
-
-        <a href="politique-confidentialite.html"
-           data-fr="Politique de confidentialité"
-           data-en="Privacy Policy">
-           Politique de confidentialité
-        </a>
-
-        <a href="politique-remboursement.html"
-           data-fr="Politique de remboursement"
-           data-en="Refund Policy">
-           Politique de remboursement
-        </a>
-
-        <a href="mentions-legales.html"
-           data-fr="Mentions légales"
-           data-en="Legal Notice">
-           Mentions légales
-        </a>
-    </div>
-
-    <div class="footer-column">
-        <h3 data-fr="Nous contacter" data-en="Contact Us">
-            Nous contacter
-        </h3>
-
-        <a href="mailto:contact@mydigitalboost.com">
-            contact@mydigitalboost.com
-        </a>
-    </div>
-
-</div>
-
-<div class="footer-bottom">
-    © <span id="year"></span> MyDigitalBoost.
-    <span data-fr="Tous droits réservés."
-          data-en="All rights reserved.">
-        Tous droits réservés.
-    </span>
-</div>
-
-</footer><script>
+<script>
 let currentLanguage = localStorage.getItem("myDigitalBoostLanguage") || "fr";
 
 function applyLanguage() {
     document.documentElement.lang = currentLanguage;
 
     document.querySelectorAll("[data-fr][data-en]").forEach(element => {
-        const translation = element.getAttribute("data-" + currentLanguage);
-
-        if (translation !== null) {
-            if (element.tagName === "H1") {
-                element.innerHTML = translation;
-            } else {
-                element.innerHTML = translation;
-            }
-        }
+        element.innerHTML = element.getAttribute("data-" + currentLanguage);
     });
 
     document.getElementById("languageButton").textContent =
@@ -727,16 +666,14 @@ function changeLanguage() {
 
 function toggleFAQ(button) {
     const answer = button.nextElementSibling;
-
-    if (answer.style.display === "block") {
-        answer.style.display = "none";
-    } else {
-        answer.style.display = "block";
-    }
+    answer.style.display =
+        answer.style.display === "block" ? "none" : "block";
 }
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
 applyLanguage();
-</script></body>
+</script>
+
+</body>
 </html>
